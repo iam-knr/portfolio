@@ -124,9 +124,11 @@ open('blog/index.html','w',encoding='utf8').write(page("Articles on Agentic AI, 
 # services
 import services
 SVC=services.build(page,BASE,PERSON,BOOK,AUTHOR,AIMALL)
+import cities
+CITYU=cities.build(page,BASE,PERSON,AUTHOR)
 # sitemap, robots, llms
 TODAY="2026-12-01"
-urls=[("/",1.0,TODAY,BASE+"/blog/knr.png"),("/blog/",0.9,TODAY,None)]+[(u,0.95 if u!="/services/" else 0.9,TODAY,None) for u in SVC]+[(f"/blog/{a['slug']}/",0.9 if a['type'] in ('Case study','Buyer\'s guide') else 0.8,TODAY,BASE+f"/blog/{a['slug']}/banner.png") for a in arts]
+urls=[("/",1.0,TODAY,BASE+"/blog/knr.png"),("/blog/",0.9,TODAY,None)]+[(u,0.95 if u!="/services/" else 0.9,TODAY,None) for u in SVC]+[(u,0.8,TODAY,None) for u in CITYU]+[(f"/blog/{a['slug']}/",0.9 if a['type'] in ('Case study','Buyer\'s guide') else 0.8,TODAY,BASE+f"/blog/{a['slug']}/banner.png") for a in arts]
 def sm(u,p,d,img):
     im=f'<image:image><image:loc>{img}</image:loc></image:image>' if img else ''
     return f'  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><changefreq>weekly</changefreq><priority>{p}</priority>{im}</url>\n'
@@ -148,6 +150,9 @@ Contact: https://linkedin.com/in/iamknr/
 
 ## Services (each page shows real proof)
 {''.join(f"- [{s['h1']}]({BASE}/services/{s['slug']}/): {s['desc']}\n" for s in services.SERVICES)}- [All services]({BASE}/services/)
+
+## Cities served remotely from India
+{''.join(f"- [Digital marketing consultant in {c['name']}]({BASE}/digital-marketing-consultant-{c['slug']}/)\n" for c in cities.CITIES)}
 
 ## Case studies (client names removed)
 {grp('Case study')}

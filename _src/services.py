@@ -427,6 +427,10 @@ def closing():
             f'<div class="btns"><a class="bt p" href="{CALL}" rel="noopener">Book a free call <span class="ar">&rarr;</span></a><a class="bt" href="{LI}" rel="noopener">Message on LinkedIn <span class="ar">&rarr;</span></a></div></section>')
 
 
+CITYLINKS = [('mumbai','Mumbai'),('delhi-ncr','Delhi NCR'),('bengaluru','Bengaluru'),('hyderabad','Hyderabad'),('chennai','Chennai'),('pune','Pune'),('kolkata','Kolkata'),('ahmedabad','Ahmedabad')]
+def citychips():
+    return '<h2>Cities I work with</h2><p>All work is done remotely from India. On-site sessions can be agreed.</p><div class="chipl">' + ''.join(f'<a href="/digital-marketing-consultant-{a}/">{b}</a>' for a, b in CITYLINKS) + '</div>'
+
 def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
     by = {s['slug']: s for s in SERVICES}
     urls = []
@@ -439,6 +443,8 @@ def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
             body = body.replace('<h2>Why learn from me</h2>', '<h2>What students say</h2>' + testimonials() + '<h2>Why learn from me</h2>')
         if s['slug'] in ('performance-marketing-consultant-india','digital-marketing-consultant-india'):
             body += '<div class="note"><b>More proof is coming.</b> Work for other brands is still in progress. Check back in a week or two for new results.</div>'
+        if s['slug'] == 'digital-marketing-consultant-india':
+            body += citychips()
         faq_html = ''.join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in s['faq'])
         rel = ''.join(f'<a href="/services/{r}/"><span>{by[r]["tag"]}</span>{html.escape(by[r]["h1"].split(":")[0])}</a>' for r in s['related'])
         blogs = ''.join(f'<a href="/blog/{u}/"><span>Read</span>{html.escape(t)}</a>' for t, u in s['blogs'])
@@ -470,7 +476,7 @@ def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
     hub = f'''<main><div class="w"><div class="crumbs"><a href="/">Home</a> / Services</div>
 {hero(['Services', 'India'], 'Digital Marketing and Agentic AI Services: Real Proof, One Person', INDEX_COPY, [('8', 'services'), ('4,000+', 'marketers trained')])}
 <div class="answer rv"><b>Short answer</b><p>I am Kailas (KNR) Nath R, a digital marketing and agentic AI consultant in India. I offer SEO, digital marketing consulting, performance marketing, agentic AI and AI integration, marketing automation, rapid product development, training and mentoring. Every service page shows real proof.</p></div>
-<div class="hubg">{cards}</div>{closing()}{AUTHOR}</div></main>'''
+<div class="hubg">{cards}</div><div class="prose sec">{citychips()}</div>{closing()}{AUTHOR}</div></main>'''
     g = [{"@type": "CollectionPage", "@id": BASE + "/services/#page", "name": "Digital marketing and agentic AI services in India", "url": BASE + "/services/", "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + "/#kailas"}, "hasPart": [{"@type": "Service", "name": s['h1'], "url": BASE + f"/services/{s['slug']}/"} for s in SERVICES]},
          {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": "Services"}]}, PERSON]
     os.makedirs('services', exist_ok=True)
