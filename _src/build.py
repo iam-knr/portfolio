@@ -20,9 +20,9 @@ def parse(path):
     m['body']=body.strip();return m
 arts=[parse(p) for p in sorted(glob.glob('_src/*.html'))]
 arts.sort(key=lambda a:int(a['order']))
-HEADER=f'''<header class="top"><div class="wide"><a class="logo" href="/">K<b>N</b>R</a><nav aria-label="Main"><a href="/">Home</a><a href="/blog/">Articles</a><a href="/#hire">Hire</a><a href="https://linkedin.com/in/iamknr/" rel="noopener">LinkedIn</a></nav></div></header>'''
+HEADER=f'''<header class="top"><div class="wide"><a class="logo" href="/">K<b>N</b>R</a><nav aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/blog/">Articles</a><a href="/#hire">Hire</a><a href="https://linkedin.com/in/iamknr/" rel="noopener">LinkedIn</a></nav></div></header>'''
 AUTHOR='''<section class="author" aria-label="About the author"><img src="/blog/knr.png" width="150" height="150" alt="Kailas (KNR) Nath R working on his laptop" loading="lazy"><div><div class="lab">About the author</div><h2>Kailas (KNR) Nath R</h2><p class="role">Agentic AI Consultant and Digital Marketing Consultant, India</p><p>Kailas runs paid ads for enterprise and retail brands, builds AI agents and writes the code himself. He is co-founder of Ads Mentor, founder of Dealfox AI CRM, and has trained more than 4,000 marketers in live classes. He is the author of a book on social media ads. He writes here about what he actually builds and runs, and says plainly when something did not work.</p><ul class="facts"><li>7+ years in digital marketing</li><li>4,000+ marketers trained</li><li>Ads Mentor co-founder</li><li>Dealfox AI CRM founder</li><li>Based in India</li></ul><div class="links"><a href="https://linkedin.com/in/iamknr/" rel="me noopener">LinkedIn</a><a href="https://github.com/iam-knr/" rel="me noopener">GitHub</a><a href="https://aiinmarketing.in/author/kailasnathr" rel="me noopener">AI in Marketing</a><a href="https://adsmentor.in" rel="noopener">Ads Mentor</a><a href="https://books.iamknr.in/" rel="noopener">The book</a><a href="/#hire">Work with Kailas</a></div></div></section>'''
-FOOT='''<footer><div class="wide"><div class="row"><a href="/">Home</a><a href="/blog/">All articles</a><a href="/sitemap.xml">Sitemap</a><a href="/llms.txt">llms.txt</a><a href="https://github.com/iam-knr/">GitHub</a></div>&copy; 2026 Kailas (KNR) Nath R. Based in India.</div></footer>'''
+FOOT='''<footer><div class="wide"><div class="row"><a href="/">Home</a><a href="/services/">Services</a><a href="/blog/">All articles</a><a href="/sitemap.xml">Sitemap</a><a href="/llms.txt">llms.txt</a><a href="https://github.com/iam-knr/">GitHub</a></div>&copy; 2026 Kailas (KNR) Nath R. Based in India.</div></footer>'''
 def page(title,desc,path,body,schema,kw="",ptype="article",img=None):
     img=img or BASE+'/blog/knr.png'
     url=BASE+path
@@ -46,7 +46,7 @@ def page(title,desc,path,body,schema,kw="",ptype="article",img=None):
 <meta name="twitter:image" content="{img}">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script>
 {FONTS}
-<link rel="stylesheet" href="/blog/blog.css?v=6">
+<link rel="stylesheet" href="/blog/blog.css?v=7">
 </head><body><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THB53BBN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 {HEADER}
 {body}
@@ -121,9 +121,12 @@ idx=f'''<main><div class="wrap"><div class="crumbs"><a href="/">Home</a> / Artic
 {AUTHOR}</div></main>'''
 g=[{"@type":"CollectionPage","name":"Articles on agentic AI, MCP and AI in marketing","url":BASE+"/blog/","author":{"@id":BASE+"/#kailas"},"hasPart":[{"@type":"Article","headline":a['h1'],"url":BASE+f"/blog/{a['slug']}/"} for a in arts]},PERSON]
 open('blog/index.html','w',encoding='utf8').write(page("Articles on Agentic AI, MCP and AI in Marketing | Kailas (KNR) Nath R","Definition-led guides on agentic AI, Model Context Protocol, AI in marketing, AI in advertising and AI landing pages, by Kailas (KNR) Nath R, an agentic AI consultant in India.","/blog/",idx,{"@context":"https://schema.org","@graph":g},ptype="website"))
+# services
+import services
+SVC=services.build(page,BASE,PERSON,BOOK,AUTHOR,AIMALL)
 # sitemap, robots, llms
 TODAY="2026-12-01"
-urls=[("/",1.0,TODAY,BASE+"/blog/knr.png"),("/blog/",0.9,TODAY,None)]+[(f"/blog/{a['slug']}/",0.9 if a['type'] in ('Case study','Buyer\'s guide') else 0.8,TODAY,BASE+f"/blog/{a['slug']}/banner.png") for a in arts]
+urls=[("/",1.0,TODAY,BASE+"/blog/knr.png"),("/blog/",0.9,TODAY,None)]+[(u,0.95 if u!="/services/" else 0.9,TODAY,None) for u in SVC]+[(f"/blog/{a['slug']}/",0.9 if a['type'] in ('Case study','Buyer\'s guide') else 0.8,TODAY,BASE+f"/blog/{a['slug']}/banner.png") for a in arts]
 def sm(u,p,d,img):
     im=f'<image:image><image:loc>{img}</image:loc></image:image>' if img else ''
     return f'  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><changefreq>weekly</changefreq><priority>{p}</priority>{im}</url>\n'
@@ -142,6 +145,9 @@ Contact: https://linkedin.com/in/iamknr/
 - Digital marketing consulting in India: paid ads on Meta and Google, funnels, tracking, reporting.
 - Agentic AI consulting and architecture: AI agents, n8n workflows, MCP connections, with limits and review steps.
 - Advertising training through Ads Mentor and AI in Marketing (AIM).
+
+## Services (each page shows real proof)
+{''.join(f"- [{s['h1']}]({BASE}/services/{s['slug']}/): {s['desc']}\n" for s in services.SERVICES)}- [All services]({BASE}/services/)
 
 ## Case studies (client names removed)
 {grp('Case study')}
