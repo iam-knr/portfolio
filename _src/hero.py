@@ -24,7 +24,7 @@ CFG['backstep-updates-wordpress-plugin-rollback']=(["Backstep","Updates"],"Snaps
 def pill(x,y,t,fill="#fff",tc=INK):
     w=len(t)*13+34
     return f'<rect x="{x-w/2:.0f}" y="{y-20}" width="{w}" height="40" rx="20" fill="{fill}" stroke="{INK}" stroke-width="2"/><text x="{x}" y="{y+6}" font-size="18" font-weight="700" fill="{tc}" text-anchor="middle" {F}>{e(t)}</text>'
-def svg(slug):
+def svg_old(slug):
     lines,sub,hub,sats,cards,alt=CFG[slug]
     o=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="{e(alt)}">'
     o+=f'<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>'
@@ -63,3 +63,7 @@ def svg(slug):
 
 CFG['meta-lead-generation-case-study-otp-verified-leads']=(["Meta lead gen","case study"],"OTP verified leads. 30% lower cost per lead.","Meta",["Spend","Leads","CPL","OTP","Report"],("Verify the lead","Show every month"),"A Meta ads hub with spend, leads, cost per lead, OTP and report around it.")
 CFG['seo-case-study-rank-1-google-15-days']=(["SEO case study","rank 1 in 15 days"],"One query. One better page. Honest limits.","SEO",["Query","Page","Schema","Links","Data"],("Fix the page","Report the limits"),"An SEO hub with query, page, schema, links and data around it.")
+
+import hero2
+def svg(slug):
+    return hero2.svg(slug),CFG[slug][5]
