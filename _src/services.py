@@ -323,40 +323,138 @@ SERVICES.append(dict(
         ('Is the training online or in person?', 'The courses are live online. Corporate sessions can be online or at your office, depending on the city and team size.'),
         ('Where can I get the book?', 'At books.iamknr.in. It is called The Ad Account Nobody Shows You and covers Meta, LinkedIn, TikTok, Snapchat and X.'),
         ('Do you guarantee a job after the course?', 'No training can honestly guarantee that. The programs offer placement support such as interview prep and application help, and the details are on each site.')],
-    related=['digital-marketing-consultant-india', 'seo-consultant-india', 'agentic-ai-consultant-india'],
+    related=['best-digital-marketing-trainer-mentor-india', 'digital-marketing-consultant-india', 'seo-consultant-india'],
     blogs=[('AI in marketing, explained', 'ai-in-marketing'), ('AI in advertising on Meta and Google', 'ai-in-advertising-meta-google-ads'), ('What is agentic AI?', 'what-is-agentic-ai')],
     service_type='Digital marketing and AI training', book=True))
 
-INDEX_COPY = 'Seven services, one person. Each page shows real proof, the limits of that proof and how a project starts.'
+INDEX_COPY = 'Eight services, one person. Each page shows real proof, the limits of that proof and how a project starts.'
+
+
+REC = 'https://www.linkedin.com/in/iamknr/details/recommendations/'
+
+# 8. Trainer / mentor page
+SERVICES.append(dict(
+    slug='best-digital-marketing-trainer-mentor-india', crumb='Digital marketing trainer and mentor in India', tag='Trainer',
+    title='Digital Marketing Trainer and Mentor in India | KNR',
+    desc='How to choose a digital marketing trainer or mentor in India, and what I offer: live courses, 1:1 mentoring and corporate sessions. 4,000+ marketers trained. Real student words.',
+    kw='best digital marketing trainer in India, digital marketing mentor India, digital marketing coach India, AI marketing trainer India, Meta ads trainer India, SEO trainer India, one on one digital marketing mentor',
+    h1='Digital Marketing Trainer and Mentor in India: How to Choose the Right One',
+    dek='Search for the best digital marketing trainer in India and you get a list of paid rankings. Here is a better way to pick, and an honest look at how I teach.',
+    answer='A good digital marketing trainer in India runs real campaigns this year, teaches on live accounts, answers doubts after class and shows student results you can check. I am Kailas (KNR) Nath R. I run paid ads and SEO for brands, have trained more than 4,000 marketers in live classes, and teach through Ads Mentor, AI in Marketing, one on one mentoring and corporate sessions.',
+    card='How to pick a trainer, plus live courses, 1:1 mentoring and corporate sessions, with student words.',
+    body=lambda: (
+        '<h2>Five checks before you pay any trainer</h2>'
+        + steps([
+            ('Do they run campaigns now?', 'Ask which accounts they manage this month. Tools and rules change every quarter, so a trainer who stopped practising teaches last year\'s method.'),
+            ('Can you see their work?', 'Look for published case studies with numbers and limits. Be careful with results shown only as screenshots without context.'),
+            ('Is the teaching live and hands-on?', 'You should work on real or sample accounts in class, not only watch slides or recordings.'),
+            ('What happens after class?', 'Ask about doubt support, mentoring and the length of it. Learning happens when you apply it.'),
+            ('Are the promises honest?', 'Nobody can guarantee a job or a salary. Placement support such as interview prep is fine. A guaranteed package is a warning sign.')])
+        + '<h2>How I teach</h2><ul>'
+        '<li><b>I practise what I teach.</b> I run paid ads and SEO for brands. My <a href="/blog/meta-lead-generation-case-study-otp-verified-leads/">Meta lead generation case study</a> and <a href="/blog/seo-case-study-rank-1-google-15-days/">SEO case study</a> show real numbers and the limits.</li>'
+        '<li><b>I build the tools.</b> I write code, so I can teach AI, automation and agentic AI along with ads and SEO.</li>'
+        '<li><b>Hands-on.</b> Sessions use live accounts, audits and live projects.</li>'
+        '<li><b>Scale.</b> 7+ years in digital marketing and more than 4,000 marketers trained in live classes.</li></ul>'
+        '<h2>What students say</h2>'
+        + '@@TESTIMONIALS@@' +
+        '<h2>Ways to learn with me</h2>'
+        '<div class="opts">'
+        '<div class="opt"><div class="k">Live course</div><h3>Ads Mentor</h3><p>Live online digital marketing training with a team of trainers and a 1 month agency internship. Next batch starts 10 December 2026.</p><a class="btn" href="https://adsmentor.in" rel="noopener">Go to adsmentor.in</a></div>'
+        '<div class="opt"><div class="k">Live course</div><h3>AI in Marketing</h3><p>Live online AI digital marketing course with AI in every module, live projects and six months of mentor support.</p><a class="btn" href="https://aiinmarketing.in" rel="noopener">Go to aiinmarketing.in</a></div>'
+        f'<div class="opt"><div class="k">Mentoring</div><h3>One on one</h3><p>One hour on your account, career or agency. Bring your screen and your questions.</p><a class="btn" href="{CALL}" rel="noopener">Book a one on one</a></div>'
+        f'<div class="opt"><div class="k">For companies</div><h3>Corporate session</h3><p>A team session built around your accounts and tools. Tell me the goal on a call.</p><a class="btn" href="{CALL}" rel="noopener">Book a corporate session</a></div>'
+        '</div>'
+        '<p>See every option on the <a href="/services/digital-marketing-training-india/">digital marketing training page</a>.</p>'),
+    faq=[
+        ('Who is the best digital marketing trainer in India?', 'No honest list can name one for everyone. Pick by five checks: current campaigns, public proof, live hands-on teaching, support after class and realistic promises. I am one option, and this page shows my proof.'),
+        ('What is the difference between a trainer and a mentor?', 'A trainer teaches a fixed course to a group. A mentor works with you on your own account or career over time. I offer both, through live courses and one on one sessions.'),
+        ('How do I book a one on one mentoring session?', 'Book an hour on Topmate, share your account or goal in advance, and bring your screen to the call.'),
+        ('Do you teach AI marketing?', 'Yes. AI in Marketing (AIM) is a live course where every module uses AI, and my corporate sessions cover Claude, ChatGPT, Gemini, n8n and agentic AI for marketers.'),
+        ('Are the testimonials real?', 'They are LinkedIn recommendations written by past students, quoted as written. Each one is on my LinkedIn profile, linked from this page.'),
+        ('Do you guarantee placement?', 'No. Training can offer interview prep and application help, but a job depends on you and the market.')],
+    related=['digital-marketing-training-india', 'digital-marketing-consultant-india', 'agentic-ai-consultant-india'],
+    blogs=[('Best digital marketing consultant in India', 'best-digital-marketing-consultant-in-india'), ('AI in marketing, explained', 'ai-in-marketing'), ('Meta lead generation case study', 'meta-lead-generation-case-study-otp-verified-leads')],
+    service_type='Digital marketing training and mentoring', tm=True))
+
+STACK = {
+ 'seo-consultant-india': ('What you get', 'Four parts of an SEO engagement', [('Query research', 'Real search phrases, the pages that rank today and where a better page can win.'), ('Pages that answer', 'Answer first, price shown, tables, FAQs and a clear next step.'), ('Technical set up', 'Schema, sitemap, robots, internal links, speed, Google and Bing.'), ('AI search visibility', 'Short direct answers, FAQ schema and llms.txt so AI tools can cite you.')]),
+ 'digital-marketing-consultant-india': ('How it works', 'One consultant for the whole funnel', [('Audit', 'Tracking, ad accounts, site and funnel checked first. You get a ranked list of fixes.'), ('Plan', 'Channels, budget split and targets written down, with the reason for each.'), ('Run', 'Ads, SEO, landing pages and automation run with weekly checks.'), ('Report', 'Plain monthly numbers, including what did not work.')]),
+ 'performance-marketing-consultant-india': ('How it works', 'Four steps from spend to leads', [('Media plan', 'Budget split by channel and audience, built before any ad goes live.'), ('Tracking', 'Pixels, events and lead quality set up so you pay for real leads.'), ('Creative and testing', 'Offer, hook and format tests with one change at a time.'), ('Scale or stop', 'Cut what costs more, grow what holds its cost per lead.')]),
+ 'agentic-ai-consultant-india': ('What I build', 'Agents that do one job well', [('Find the job', 'One repeating task with a clear result, such as lead follow up or reporting.'), ('Build the agent', 'Claude, n8n or code, with tools the agent may use and tools it may not.'), ('Add approvals', 'A person approves anything that spends money or messages a customer.'), ('Watch and improve', 'Logs, limits and a weekly review so it stays useful.')]),
+ 'marketing-automation-services-india': ('What gets automated', 'From lead to follow up', [('Capture', 'Forms, ads and WhatsApp feed one clean lead list.'), ('Nurture', 'Email and WhatsApp sequences that reply to what the lead did.'), ('Hand off', 'Sales gets the right lead at the right time, with context.'), ('Measure', 'Dashboards show each step so you can fix the weak one.')]),
+ 'rapid-product-development-india': ('The deal', 'A prototype in 48 hours', [('48 hours', 'A working prototype of your idea you can click through.'), ('1 week', 'A first full draft you can test with real users.'), ('30 days', 'Finalised and ready to go live. Dates are confirmed in writing after the first call.'), ('After launch', 'Fixes and changes agreed in writing.')]),
+ 'digital-marketing-training-india': ('Pick your path', 'Four ways to learn', [('Live course', 'Ads Mentor or AI in Marketing, live and online, with projects and an internship.'), ('Corporate session', 'A team session built around your accounts and tools.'), ('One on one', 'One hour on your account, career or agency.'), ('The book', 'The Ad Account Nobody Shows You, 160+ screenshots and 75 SOPs.')]),
+ 'best-digital-marketing-trainer-mentor-india': ('Why it works', 'How I teach', [('Live accounts', 'Real or sample accounts in class, not slides only.'), ('Current methods', 'I run ads and SEO now, so you learn what works this month.'), ('Doubt support', 'Questions are answered after class, and mentoring continues.'), ('Honest promises', 'Placement support, never a guaranteed job.')]),
+}
+CHIPS = {
+ 'seo-consultant-india': [('#1', 'Google India in 15 days'), ('DA 0', 'site at launch')],
+ 'digital-marketing-consultant-india': [('143', 'leads in the case study'), ('7+', 'years')],
+ 'performance-marketing-consultant-india': [('Rs 732 to 511', 'cost per lead in the case'), ('143', 'leads')],
+ 'agentic-ai-consultant-india': [('4', 'own AI tools built'), ('7+', 'years')],
+ 'marketing-automation-services-india': [('4,000+', 'marketers trained'), ('7+', 'years')],
+ 'rapid-product-development-india': [('48 hrs', 'first prototype'), ('30 days', 'to final')],
+ 'digital-marketing-training-india': [('4,000+', 'marketers trained'), ('10 Dec', 'next Ads Mentor batch')],
+ 'best-digital-marketing-trainer-mentor-india': [('4,000+', 'marketers trained'), ('6', 'LinkedIn recommendations')],
+}
+
+def testimonials():
+    d = json.load(open('_src/testimonials.json', encoding='utf8'))
+    figs = ''.join(f'<figure class="rv"><blockquote>&ldquo;{html.escape(t["q"])}&rdquo;</blockquote><figcaption><b>{html.escape(t["name"])}</b>Learned: {html.escape(t["what"])}<br>LinkedIn recommendation</figcaption></figure>' for t in d)
+    return f'<div class="tm">{figs}</div><p class="tmnote">Quoted from LinkedIn recommendations written by past students, shortened only. <a href="{REC}" rel="noopener">Read all recommendations on LinkedIn</a>.</p>'
+
+SHELL_CSS = '<link rel="stylesheet" href="/blog/blog.css?v=7">'
+def shell(h, region='india'):
+    h = h.replace('</head><body>', f'</head><body data-region="{region}" class="sv">', 1)
+    h = h.replace(SHELL_CSS, SHELL_CSS + '<link rel="stylesheet" href="/svc/svc.css?v=1">', 1)
+    return h.replace('</body>', '<script src="/svc/svc.js?v=1" defer></script></body>', 1)
+
+def hero(eyebrow, h1, dek, chips):
+    a, _, b = h1.partition(': ')
+    h = f'{html.escape(a)}: <em>{html.escape(b)}</em>' if b else html.escape(h1)
+    ch = ''.join(f'<div><b>{html.escape(n)}</b>{html.escape(l)}</div>' for n, l in chips)
+    eb = ''.join(f'<i>{html.escape(x)}</i>' for x in eyebrow)
+    return (f'<section class="hero"><div><div class="eb">{eb}</div><h1>{h}</h1><p class="dek">{html.escape(dek)}</p>'
+            f'<div class="btns"><a class="bt p" href="{CALL}" rel="noopener">Book a free call <span class="ar">&rarr;</span></a><a class="bt" href="#proof">See the proof <span class="ar">&darr;</span></a></div>'
+            f'<div class="chips">{ch}</div></div>'
+            '<div class="pic"><picture><source srcset="/svc/knr-portrait.webp" type="image/webp"><img src="/svc/knr-portrait.png" width="400" height="400" alt="Kailas (KNR) Nath R working on his laptop" fetchpriority="high"></picture></div></section>')
+
+def deck(lab, head, cards):
+    c = ''.join(f'<div class="card" style="--i:{i}"><div class="n">0{i+1}</div><h3>{html.escape(t)}</h3><p>{html.escape(p)}</p></div>' for i, (t, p) in enumerate(cards))
+    return f'<section class="stk"><div class="lab">{html.escape(lab)}</div><h2>{html.escape(head)}</h2><div class="deck">{c}</div></section>'
+
+def closing():
+    return (f'<section class="close rv"><h2>Want this for your business?</h2><p>Tell me the goal and I will tell you honestly if I can help. The first call is free.</p>'
+            f'<div class="btns"><a class="bt p" href="{CALL}" rel="noopener">Book a free call <span class="ar">&rarr;</span></a><a class="bt" href="{LI}" rel="noopener">Message on LinkedIn <span class="ar">&rarr;</span></a></div></section>')
 
 
 def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
     by = {s['slug']: s for s in SERVICES}
-    cta = ('<div class="cta"><h2>Want this for your business?</h2><p>Tell me the goal and I will tell you honestly if I can help. The first call is free.</p>'
-           f'<a class="btn" href="{CALL}" rel="noopener">Book a free call</a> <a class="btn alt" href="{LI}" rel="noopener">Message on LinkedIn</a></div>')
     urls = []
     for s in SERVICES:
         path = f'/services/{s["slug"]}/'
         body = s['body']()
         aimlist = '<ul class="aimlist">' + ''.join(f'<li><a href="https://aiinmarketing.in/blogs/{u}" rel="noopener">{html.escape(t)}<span>{k} &rarr;</span></a></li>' for t, u, k in AIMALL) + '</ul>'
-        body = body.replace('@@AIMLIST@@', aimlist).replace('@@BOOK@@', BOOK)
+        body = body.replace('@@AIMLIST@@', aimlist).replace('@@BOOK@@', BOOK).replace('@@TESTIMONIALS@@', testimonials())
+        if s['slug'] == 'digital-marketing-training-india':
+            body = body.replace('<h2>Why learn from me</h2>', '<h2>What students say</h2>' + testimonials() + '<h2>Why learn from me</h2>')
         faq_html = ''.join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in s['faq'])
         rel = ''.join(f'<a href="/services/{r}/"><span>{by[r]["tag"]}</span>{html.escape(by[r]["h1"].split(":")[0])}</a>' for r in s['related'])
         blogs = ''.join(f'<a href="/blog/{u}/"><span>Read</span>{html.escape(t)}</a>' for t, u in s['blogs'])
-        main = f'''<main><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/services/">Services</a> / {html.escape(s['crumb'])}</div>
-<article><h1>{html.escape(s['h1'])}</h1><p class="dek">{html.escape(s['dek'])}</p>
-<div class="by"><img src="/blog/knr.png" width="44" height="44" alt="" loading="lazy"><span>By <strong><a href="/#about" style="color:inherit">Kailas (KNR) Nath R</a></strong></span><span>Updated <time datetime="{DATE}">1 Dec 2026</time></span><span>India</span></div>
-<div class="answer"><b>Short answer</b><p>{s['answer']}</p></div>
-<div class="cta ctatop"><a class="btn" href="{CALL}" rel="noopener">Book a free call</a> <a class="btn alt" href="{LI}" rel="noopener">Message on LinkedIn</a></div>
+        lab, head, cards = STACK[s['slug']]
+        main = f'''<main><div class="w"><div class="crumbs"><a href="/">Home</a> / <a href="/services/">Services</a> / {html.escape(s['crumb'])}</div>
+{hero([s['tag'], 'India', 'Works remotely'], s['h1'], s['dek'], CHIPS[s['slug']])}
+<div class="answer rv"><b>Short answer</b><p>{s['answer']}</p></div>
+{deck(lab, head, cards)}
+<article class="sec prose" id="proof">
+<div class="by"><span>By <strong><a href="/#about" style="color:inherit">Kailas (KNR) Nath R</a></strong></span><span>Updated <time datetime="{DATE}">1 Dec 2026</time></span></div>
 {body}
 <h2>Frequently asked questions</h2>
 {faq_html}
-{cta}
 <h2>Related services</h2><div class="rel">{rel}</div>
 <h2>Read the proof</h2><div class="rel">{blogs}</div>
 </article>
+{closing()}
 {AUTHOR}</div></main>'''
-        words = len(' '.join(__import__('re').sub(r'<[^>]+>', ' ', main).split()))
         graph = [
             {"@type": "Service", "@id": BASE + path + "#service", "name": s['h1'], "serviceType": s['service_type'], "description": s['desc'], "url": BASE + path, "areaServed": {"@type": "Country", "name": "India"}, "provider": {"@id": BASE + "/#kailas"}, "availableChannel": {"@type": "ServiceChannel", "serviceUrl": CALL}},
             {"@type": "WebPage", "@id": BASE + path + "#webpage", "url": BASE + path, "name": s['title'], "description": s['desc'], "inLanguage": "en-IN", "dateModified": DATE, "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + path + "#service"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".answer", "h1"]}},
@@ -364,15 +462,15 @@ def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
             {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s['faq']]},
             PERSON]
         os.makedirs(f'services/{s["slug"]}', exist_ok=True)
-        open(f'services/{s["slug"]}/index.html', 'w', encoding='utf8').write(page(s['title'], s['desc'], path, main, {"@context": "https://schema.org", "@graph": graph}, s['kw'], ptype='website'))
+        open(f'services/{s["slug"]}/index.html', 'w', encoding='utf8').write(shell(page(s['title'], s['desc'], path, main, {"@context": "https://schema.org", "@graph": graph}, s['kw'], ptype='website')))
         urls.append(path)
-    # hub
-    cards = ''.join(f'<div class="card"><div class="k">{s["tag"]}</div><h2><a href="/services/{s["slug"]}/">{html.escape(s["h1"])}</a></h2><p>{html.escape(s["card"])}</p></div>' for s in SERVICES)
-    hub = f'''<main><div class="wrap"><div class="crumbs"><a href="/">Home</a> / Services</div><h1>Digital Marketing and Agentic AI Services in India</h1><p class="dek">{INDEX_COPY}</p>
-<div class="answer"><b>Short answer</b><p>I am Kailas (KNR) Nath R, a digital marketing and agentic AI consultant in India. I offer SEO, digital marketing consulting, performance marketing, agentic AI and AI integration, marketing automation, rapid product development and training. Every service page shows real proof.</p></div>
-<div class="cards">{cards}</div>{cta}{AUTHOR}</div></main>'''
+    cards = ''.join(f'<a class="hc rv" href="/services/{s["slug"]}/"><div class="k">{s["tag"]}</div><h2>{html.escape(s["h1"].split(":")[0])}</h2><p>{html.escape(s["card"])}</p><span class="go">See proof &rarr;</span></a>' for s in SERVICES)
+    hub = f'''<main><div class="w"><div class="crumbs"><a href="/">Home</a> / Services</div>
+{hero(['Services', 'India'], 'Digital Marketing and Agentic AI Services: Real Proof, One Person', INDEX_COPY, [('8', 'services'), ('4,000+', 'marketers trained')])}
+<div class="answer rv"><b>Short answer</b><p>I am Kailas (KNR) Nath R, a digital marketing and agentic AI consultant in India. I offer SEO, digital marketing consulting, performance marketing, agentic AI and AI integration, marketing automation, rapid product development, training and mentoring. Every service page shows real proof.</p></div>
+<div class="hubg">{cards}</div>{closing()}{AUTHOR}</div></main>'''
     g = [{"@type": "CollectionPage", "@id": BASE + "/services/#page", "name": "Digital marketing and agentic AI services in India", "url": BASE + "/services/", "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + "/#kailas"}, "hasPart": [{"@type": "Service", "name": s['h1'], "url": BASE + f"/services/{s['slug']}/"} for s in SERVICES]},
          {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": "Services"}]}, PERSON]
     os.makedirs('services', exist_ok=True)
-    open('services/index.html', 'w', encoding='utf8').write(page('Digital Marketing and Agentic AI Services in India | Kailas Nath R', 'SEO, digital marketing consulting, performance marketing, agentic AI, marketing automation, rapid product development and training in India. Real proof on every page.', '/services/', hub, {"@context": "https://schema.org", "@graph": g}, 'digital marketing services India, agentic AI services India, SEO consultant India, performance marketing India, marketing automation India', ptype='website'))
+    open('services/index.html', 'w', encoding='utf8').write(shell(page('Digital Marketing and Agentic AI Services in India | Kailas Nath R', 'SEO, digital marketing consulting, performance marketing, agentic AI, marketing automation, rapid product development and training in India. Real proof on every page.', '/services/', hub, {"@context": "https://schema.org", "@graph": g}, 'digital marketing services India, agentic AI services India, SEO consultant India, performance marketing India, marketing automation India', ptype='website')))
     return ['/services/'] + urls
