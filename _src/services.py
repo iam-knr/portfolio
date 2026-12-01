@@ -405,7 +405,7 @@ def testimonials():
 SHELL_CSS = '<link rel="stylesheet" href="/blog/blog.css?v=7">'
 def shell(h, region='india'):
     h = h.replace('</head><body>', f'</head><body data-region="{region}" class="sv">', 1)
-    h = h.replace(SHELL_CSS, SHELL_CSS + '<link rel="stylesheet" href="/svc/svc.css?v=1">', 1)
+    h = h.replace(SHELL_CSS, SHELL_CSS + '<link rel="stylesheet" href="/svc/svc.css?v=2">', 1)
     return h.replace('</body>', '<script src="/svc/svc.js?v=1" defer></script></body>', 1)
 
 def hero(eyebrow, h1, dek, chips):
@@ -429,7 +429,7 @@ def closing():
 
 CITYLINKS = [('mumbai','Mumbai'),('delhi-ncr','Delhi NCR'),('bengaluru','Bengaluru'),('hyderabad','Hyderabad'),('chennai','Chennai'),('pune','Pune'),('kolkata','Kolkata'),('ahmedabad','Ahmedabad')]
 def citychips():
-    return '<h2>Cities I work with</h2><p>All work is done remotely from India. On-site sessions can be agreed.</p><div class="chipl">' + ''.join(f'<a href="/digital-marketing-consultant-{a}/">{b}</a>' for a, b in CITYLINKS) + '</div>'
+    return '<h2>Cities I work with</h2><p>All work is done remotely from India. On-site sessions can be agreed.</p><div class="chipl">' + ''.join(f'<a href="/digital-marketing-consultant-{a}/">{b}</a>' for a, b in CITYLINKS) + '</div><h2>Countries I work with</h2><p>Remote from India, with calls scheduled to your time zone.</p><div class="chipl">' + ''.join(f'<a href="/digital-marketing-consultant-{a}/">{b}</a>' for a, b in [('uae','UAE'),('saudi-arabia','Saudi Arabia'),('oman','Oman'),('qatar','Qatar'),('uk','UK'),('usa','USA')]) + '</div>'
 
 def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
     by = {s['slug']: s for s in SERVICES}

@@ -2,7 +2,7 @@
 body[data-region]{--acc:#d81e16;--acc-ink:#fff;--sub:#8a8174}
 body[data-region=uk]{--acc:#14284b}
 body[data-region=us]{--acc:#1f4fd8}
-body[data-region=uae]{--acc:#0e7c72}
+body[data-region=uae],body[data-region=gulf]{--acc:#0e7c72}
 .sv{overflow-x:clip}
 .sv a:focus-visible,.sv button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .sv .w{max-width:1140px;margin:0 auto;padding:0 20px}

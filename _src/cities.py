@@ -99,3 +99,91 @@ def build(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
         open(path.strip('/') + '/index.html', 'w', encoding='utf8').write(shell(page(title, desc, path, main, {"@context": "https://schema.org", "@graph": graph}, f'digital marketing consultant {n}, SEO consultant {n}, performance marketing {n}, AI consultant {n}', ptype='website')))
         urls.append(path)
     return urls
+
+
+COUNTRIES = [
+ dict(slug='uae', name='UAE', full='the United Arab Emirates', region='gulf', where='Dubai, Abu Dhabi and Sharjah', tz='The UAE is 1.5 hours behind India, so we share almost the whole working day.',
+  intro='The UAE is one of the most competitive digital markets in the world. Dubai and Abu Dhabi businesses in real estate, hospitality, retail, finance and services all pay for the same audiences, and many serve a very mixed population that searches in English, Arabic and Hindi. A large part of the market is run by Indian professionals and founders, which makes a India-based consultant easy to work with.',
+  inds=[('Real estate and property','Lead quality and speed of reply decide results. I set up lead verification, tracking and a follow up flow so the sales team sees which leads are real.'),('Hospitality, retail and e-commerce','Meta and Google campaigns with a clear cost per booking or order, and product or service pages that answer buyer questions.'),('Professional services and B2B','SEO and AI search visibility for firms that win work through search, referrals and LinkedIn.')],
+  cards=[('AI search and GEO','Answer-first pages, FAQ schema and llms.txt so you are named in Google AI answers, ChatGPT and Perplexity.'),('Performance marketing','Meta and Google lead campaigns with a written media plan and honest reports.'),('Agentic AI and automation','First agents for lead follow up, reporting and content checks, with human approval.'),('Team training','Sessions for your marketing team, online at a time that suits the Gulf.')],
+  faq=[('Do you work with UAE businesses from India?','Yes. I work remotely from India with clients in Dubai, Abu Dhabi and across the UAE, using video calls, shared dashboards and chat. The UAE is only 1.5 hours behind India.'),('Can you handle Arabic content?','Arabic copy should be written by a native speaker. I plan the structure, tracking and campaigns around it and work with your writer or translator.')],
+  near=['saudi-arabia','oman','qatar']),
+ dict(slug='saudi-arabia', name='Saudi Arabia', full='Saudi Arabia', region='gulf', where='Riyadh, Jeddah and the Eastern Province', tz='Saudi Arabia is 2.5 hours behind India, so calls fit easily in the Indian afternoon.',
+  intro='Saudi Arabia is the largest economy in the Gulf, and Vision 2030 is pushing growth in tourism, entertainment, retail, logistics and technology. New businesses are appearing quickly, and many are building their first serious online presence. That creates demand for search visibility, performance marketing and automation done properly from the start. I work remotely from India with Saudi businesses and agencies.',
+  inds=[('Tourism, entertainment and hospitality','Seasonal demand, booking pages and campaigns that are tracked down to the booking.'),('Retail and e-commerce','Product feeds, Meta and Google campaigns and a clear cost per order target.'),('Startups and technology','Landing pages, SEO and a first automation set up in weeks.')],
+  cards=[('AI search and SEO','Pages built to rank and to be cited by AI tools, with clean structure for Arabic and English versions.'),('Performance marketing','Meta, Google and YouTube campaigns tied to leads or sales.'),('Agentic AI and automation','Agents and workflows for follow up and reporting, with approvals.'),('Training for marketing teams','Online sessions on ads, SEO and AI, planned around Saudi working hours.')],
+  faq=[('Do you work with Saudi companies?','Yes, remotely from India. Saudi Arabia is 2.5 hours behind India, and I schedule calls to fit your week, including the Sunday to Thursday working pattern.'),('Do you offer Arabic marketing?','Arabic copy should come from a native speaker. I handle the plan, tracking, campaign structure and reporting around your Arabic content.')],
+  near=['uae','qatar','oman']),
+ dict(slug='oman', name='Oman', full='Oman', region='gulf', where='Muscat, Salalah and Sohar', tz='Oman is 1.5 hours behind India, so we share most of the working day.',
+  intro='Oman\'s market is smaller than its neighbours, which means a good local search presence and a well run campaign can stand out quickly. Under Oman Vision 2040, sectors such as tourism, logistics, manufacturing and services are growing. Many Omani businesses are family-owned and are moving more of their buying and selling online. I work remotely from India with companies in Muscat and across Oman.',
+  inds=[('Tourism and hospitality','Local search, bookings and campaigns for visitors from the Gulf and abroad.'),('Trading, logistics and manufacturing','B2B search pages, catalogues and enquiry tracking.'),('Retail and services','Google Business Profile, WhatsApp enquiries and simple lead tracking.')],
+  cards=[('Local SEO and AI search','Be found for searches in Muscat and across Oman, and in AI answers.'),('Performance marketing','Small budgets tested one change at a time.'),('Automation','WhatsApp and email follow up so enquiries do not wait.'),('Training','Corporate sessions online, built around your accounts.')],
+  faq=[('Do you work with Omani businesses?','Yes, remotely from India. Oman is 1.5 hours behind India, so scheduling is simple.'),('Is a smaller market worth investing in?','Often yes. Competition for local search is lower, so a well built page can rank and bring enquiries with a modest budget. I share real numbers and limits before you spend.')],
+  near=['uae','saudi-arabia','qatar']),
+ dict(slug='qatar', name='Qatar', full='Qatar', region='gulf', where='Doha and Lusail', tz='Qatar is 2.5 hours behind India, so calls fit easily in the Indian afternoon.',
+  intro='Qatar has a small, wealthy and highly connected market centred on Doha. Real estate, hospitality, education, healthcare and professional services are the main sectors, and a large Indian community lives and works there. Buyers compare options online and expect a polished experience, so tracking, page quality and fast follow up matter. I work remotely from India with Qatar businesses.',
+  inds=[('Real estate and property','Verified leads, tracked enquiries and quick follow up.'),('Education and healthcare','Search visibility, trusted content and careful ad copy.'),('Professional services','SEO and AI search visibility for firms that win through search and referrals.')],
+  cards=[('AI search and SEO','Structured pages that Google and AI tools can understand and cite.'),('Performance marketing','Meta and Google campaigns with lead quality checks.'),('Agentic AI','A first agent for one repeating job, with approvals.'),('Training','Online team sessions on ads, SEO and AI.')],
+  faq=[('Do you work with Qatar companies?','Yes, remotely from India. Qatar is 2.5 hours behind India.'),('Can you help with both English and Arabic search?','I plan the structure and tracking for both. Arabic copy should be written by a native speaker, and I work with your writer.')],
+  near=['uae','saudi-arabia','oman']),
+ dict(slug='uk', name='UK', full='the United Kingdom', region='uk', where='London, Manchester, Birmingham and across the UK', tz='The UK is 4.5 to 5.5 hours behind India, so calls run in the Indian afternoon and evening.',
+  intro='UK businesses, especially small and mid-sized ones, are under pressure to do more marketing with less budget, and many are looking at AI to help. They also care about clear pricing, privacy rules and honest reporting. I work remotely from India with UK companies, agencies and founders, and set work up so it respects GDPR and your internal approvals.',
+  inds=[('Small and mid-sized businesses','A practical plan, tracking you can verify and one or two channels done well.'),('Agencies','A senior pair of hands for SEO, paid media, automation or AI work you can resell, with clear scopes.'),('E-commerce and SaaS','Search, paid social and automation tied to revenue, with AI search visibility.')],
+  cards=[('AI search and GEO','Answer-first pages, schema and llms.txt for visibility in AI answers.'),('Performance marketing','Meta and Google campaigns with a written media plan.'),('Agentic AI and automation','Workflows and agents with approvals, logs and clear limits.'),('Training','Online sessions for teams, scheduled for UK hours.')],
+  faq=[('Do you work with UK clients from India?','Yes. I work remotely, and calls are scheduled in the Indian afternoon and evening, which is morning and afternoon in the UK.'),('How do you handle data and privacy?','I use your own accounts so you keep ownership, ask for the minimum access needed, and set up consent and tracking to match your privacy policy. You should check specific legal requirements with your own adviser.')],
+  near=['usa','uae']),
+ dict(slug='usa', name='USA', full='the United States', region='us', where='New York, California, Texas and across the US', tz='The US East Coast is 10.5 hours behind India, so calls are in the Indian evening or early morning.',
+  intro='The US is the largest and most competitive digital market, and most American businesses already have agencies and in-house teams. A remote consultant from India is most useful for a specific job: a one-off audit, an AI search or GEO plan, an automation build, a prototype, or extra senior capacity for an agency. I work remotely from India with US startups, agencies and small businesses on that basis.',
+  inds=[('Startups and SaaS','Programmatic SEO, GEO and automation built quickly, with prototypes in days.'),('Agencies','White-label style support for SEO, paid media and AI workflows, with clear scopes and handover.'),('Small businesses','Practical audits, tracking fixes and a short list of actions in order of impact.')],
+  cards=[('AI search and GEO audit','Where you appear in Google AI answers, ChatGPT and Perplexity, and what to fix.'),('Performance marketing support','Meta and Google account reviews and campaign builds.'),('Automation and agents','n8n and Claude workflows for follow up and reporting.'),('Rapid prototype','A working prototype in 48 hours, a first draft in a week.')],
+  faq=[('Can you work US hours?','The time difference is large, so I work in the Indian evening for calls and share written updates and recordings for the rest. Most work does not need live meetings.'),('What jobs suit a remote consultant in India?','Audits, GEO and SEO plans, automation builds, prototypes and extra capacity for agencies. These are projects with a clear scope and handover.')],
+  near=['uk','uae']),
+]
+
+def build_countries(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
+    by = {c['slug']: c for c in COUNTRIES}
+    urls = []
+    for c in COUNTRIES:
+        path = f'/digital-marketing-consultant-{c["slug"]}/'
+        n = c['name']
+        nm = 'the ' + n if n in ('UK', 'UAE', 'USA') else n
+        title = f'AI and Digital Marketing Consultant for {nm} | KNR'
+        desc = f'SEO, AI search (GEO), performance marketing, agentic AI and training for {nm} businesses. Remote from India, with real proof and honest limits. Book a free call.'
+        h1 = f'AI and Digital Marketing Consultant for {nm}: Remote, With Real Proof'
+        dek = f'I work with businesses in {c["full"]} from India: AI search, SEO, performance marketing, automation and training. {c["tz"]}'
+        answer = f'I am Kailas (KNR) Nath R, a digital marketing and agentic AI consultant based in India. I work remotely with businesses in {c["full"]}, including {c["where"]}. I cover AI search and SEO, Meta and Google ads, automation, agentic AI and training. I have managed more than ₹3.2 crore in ad budget over five years. {c["tz"]}'
+        inds = ''.join(f'<li><b>{html.escape(a)}.</b> {html.escape(b)}</li>' for a, b in c['inds'])
+        faq = c['faq'] + [('How do we work together from different countries?', 'Over video calls, shared dashboards and chat, using your own accounts so you keep ownership. I send written updates and a monthly report, and I tell you plainly what is not working.'), ('Do you have a local office or team in ' + nm + '?', 'No. I work from India. For most digital marketing work that does not matter, because the work is done in your accounts and data. If you need people on the ground, I will say so.')]
+        faq_html = ''.join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faq)
+        svc = ''.join(f'<a href="/services/{s["slug"]}/">{html.escape(s["h1"].split(":")[0])}</a>' for s in SERVICES)
+        near = ''.join(f'<a href="/digital-marketing-consultant-{x}/">{by[x]["name"]}</a>' for x in c['near']) + '<a href="/services/">All services</a><a href="/digital-marketing-consultant-mumbai/">India cities</a>'
+        main = f'''<main><div class="w"><div class="crumbs"><a href="/">Home</a> / <a href="/services/">Services</a> / Consultant for {html.escape(nm)}</div>
+{hero(['Consultant', n, 'Works remotely'], h1, dek, [('₹3.2 Cr+', 'ad budget managed in 5 years'), ('4,000+', 'marketers trained')])}
+<div class="answer rv"><b>Short answer</b><p>{answer}</p></div>
+{deck('What you get in ' + nm, 'Four ways I help ' + nm + ' businesses', c['cards'])}
+<article class="sec prose" id="proof">
+<h2>Digital marketing for {html.escape(nm)} businesses</h2>
+<p>{html.escape(c['intro'])}</p>
+<h2>Where it applies</h2><ul>{inds}</ul>
+<h2>Proof you can check</h2>
+<p>Across five years I have managed more than ₹3.2 crore in ad budget. These two studies are shown in full, with their limits.</p>
+<ul><li><a href="/blog/meta-lead-generation-case-study-otp-verified-leads/">Meta lead generation case study</a>: ₹77,406 spent, 143 leads, cost per lead from ₹732 to ₹511 after OTP verification.</li>
+<li><a href="/blog/seo-case-study-rank-1-google-15-days/">SEO case study</a>: a new course site reached rank 1 on Google India in 15 days, for one low-volume query.</li></ul>
+<p>More brand work is still in progress. Check back in a week or two.</p>
+<h2>All services</h2><div class="chipl">{svc}</div>
+<h2>Frequently asked questions</h2>
+{faq_html}
+<h2>Also see</h2><div class="chipl">{near}</div>
+</article>
+{closing()}
+{AUTHOR}</div></main>'''
+        graph = [
+            {"@type": "Service", "@id": BASE + path + "#service", "name": f'Digital marketing and AI consulting for {n}', "serviceType": "Digital marketing and agentic AI consulting", "description": desc, "url": BASE + path, "areaServed": {"@type": "Country", "name": n}, "provider": {"@id": BASE + "/#kailas"}, "availableChannel": {"@type": "ServiceChannel", "serviceUrl": CALL}},
+            {"@type": "WebPage", "@id": BASE + path + "#webpage", "url": BASE + path, "name": title, "description": desc, "inLanguage": "en", "dateModified": DATE, "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + path + "#service"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".answer", "h1"]}},
+            {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": BASE + "/services/"}, {"@type": "ListItem", "position": 3, "name": f'Consultant for {nm}'}]},
+            {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+            PERSON]
+        os.makedirs(path.strip('/'), exist_ok=True)
+        open(path.strip('/') + '/index.html', 'w', encoding='utf8').write(shell(page(title, desc, path, main, {"@context": "https://schema.org", "@graph": graph}, f'digital marketing consultant {n}, AI marketing consultant {n}, SEO consultant {n}, GEO consultant {n}, agentic AI consultant {n}', ptype='website'), region=c['region']))
+        urls.append(path)
+    return urls
