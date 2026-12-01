@@ -5,13 +5,19 @@ E = html.escape
 
 def sky(kind):
     # Original abstract skylines. No real buildings are copied.
+    import random
+    rnd = random.Random(kind)
+    gen = []
+    x = 10
+    while x < 290:
+        w = rnd.choice([18,20,22,24,26]); h = rnd.choice([34,40,48,56,64,72,84]); gen.append((x, h, w)); x += w + rnd.choice([2,4,6])
     shapes = {
      'mumbai': [(10,60,22),(36,40,18),(58,72,24),(86,30,20),(110,56,26),(140,44,18),(162,80,22),(188,36,26),(218,62,20),(244,50,24),(272,70,20),(296,38,24)],
      'bengaluru': [(10,34,26),(40,52,20),(64,28,30),(98,64,22),(124,40,26),(154,58,18),(176,30,28),(208,48,22),(234,68,24),(262,36,20),(286,54,26)],
      'uae': [(10,40,20),(34,56,18),(56,30,22),(82,140,10),(96,70,22),(122,48,20),(146,90,16),(166,52,22),(192,44,18),(214,66,24),(242,38,20),(266,58,22),(292,34,18)],
      'saudi-arabia': [(10,44,24),(38,60,20),(62,36,26),(92,120,12),(108,84,20),(132,50,24),(160,66,18),(182,40,26),(212,58,22),(238,46,20),(262,72,18),(284,38,26)],
      'uk': [(10,42,22),(36,58,18),(58,34,24),(86,70,20),(110,100,8),(122,62,22),(148,46,18),(170,78,22),(196,40,26),(226,56,20),(250,44,24),(278,62,20)],
-    }[kind]
+    }.get(kind, gen)
     rects = ''.join(f'<rect x="{x}" y="{150-h}" width="{w}" height="{h}" />' for x, h, w in shapes)
     wins = ''.join(f'<rect class="wn" x="{x+4}" y="{150-h+8+j*14}" width="4" height="5" />' for x, h, w in shapes for j in range(max(0, min(5, (h-12)//14))) if (x+j) % 3 != 0)
     return f'<svg class="sky" viewBox="0 0 320 156" role="img" aria-label="Stylised skyline artwork"><g class="bd">{rects}</g><g class="wns">{wins}</g><rect x="0" y="150" width="320" height="2" class="gd"/></svg>'
@@ -281,3 +287,5 @@ def deep_html(slug):
     if not d: return h
     b=''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q,a in d['buyer'])
     return h.replace('</section>',f'<h2>Questions people type before they call</h2>{b}</section>')
+
+import deep2  # noqa
