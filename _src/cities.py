@@ -25,7 +25,7 @@ CITIES = [
   intro='Hyderabad has a large IT and services base, a strong pharma and healthcare sector, and a busy real estate market. Many firms here sell to other businesses or to families making large decisions, so trust and follow up matter more than clicks. I work remotely from India with Hyderabad businesses that want measurable lead generation and clear reports.',
   inds=[('Healthcare and pharma services','Local search, reviews, careful claims and tracked calls and appointment requests.'),('Real estate','Project launches, lead verification and quick sales follow up. OTP verified leads cut my cost per lead by 30% in my case study.'),('IT services and training','Search, LinkedIn and course funnels with clear fees and next steps.')],
   cards=[('Consulting for service businesses','Channels and budgets set around how your customers decide.'),('Performance marketing','Meta lead ads with OTP verification, plus Google Search.'),('Local and national SEO','Pages for Hyderabad searches and for the wider country.'),('Automation','WhatsApp and email follow up so no lead waits for a reply.')],
-  faq=[('Do you run lead generation for Hyderabad real estate?','I can. My Meta case study shows how OTP verified leads moved cost per lead from Rs 732 to Rs 511 in about five weeks, with the limits written beside it.'),('Is your service available in Hyderabad in person?','The work is remote from India. On-site sessions can be agreed for team training or workshops.')],
+  faq=[('Do you run lead generation for Hyderabad real estate?','I can. My Meta case study shows how OTP verified leads moved cost per lead from ₹732 to ₹511 in about five weeks, with the limits written beside it.'),('Is your service available in Hyderabad in person?','The work is remote from India. On-site sessions can be agreed for team training or workshops.')],
   near=['bengaluru','chennai','mumbai']),
  dict(slug='chennai', name='Chennai', state='Tamil Nadu',
   intro='Chennai has a deep base of manufacturing, auto, healthcare, education and exporters, many of them family-run firms that are only now moving buying decisions online. For them, a clear website, good local search and simple lead tracking often matter more than advanced tactics. I work remotely from India with Chennai businesses that want practical steps and straight answers.',
@@ -70,7 +70,7 @@ def build(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
         svc = ''.join(f'<a href="/services/{s["slug"]}/">{html.escape(s["h1"].split(":")[0])}</a>' for s in SERVICES)
         near = ''.join(f'<a href="/digital-marketing-consultant-{x}/">{by[x]["name"]}</a>' for x in c['near'])
         main = f'''<main><div class="w"><div class="crumbs"><a href="/">Home</a> / <a href="/services/">Services</a> / Digital marketing consultant in {html.escape(n)}</div>
-{hero(['Consultant', n, 'Works remotely'], h1, dek, [('143', 'leads in the case study'), ('4,000+', 'marketers trained')])}
+{hero(['Consultant', n, 'Works remotely'], h1, dek, [('₹3.2 Cr+', 'ad budget managed in 5 years'), ('4,000+', 'marketers trained')])}
 <div class="answer rv"><b>Short answer</b><p>{answer}</p></div>
 {deck('What you get in ' + n, 'Four ways I help ' + n + ' businesses', c['cards'])}
 <article class="sec prose" id="proof">
@@ -78,7 +78,8 @@ def build(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
 <p>{html.escape(c['intro'])}</p>
 <h2>Where it applies</h2><ul>{inds}</ul>
 <h2>Proof you can check</h2>
-<ul><li><a href="/blog/meta-lead-generation-case-study-otp-verified-leads/">Meta lead generation case study</a>: Rs 77,406 spent, 143 leads, cost per lead from Rs 732 to Rs 511 after OTP verification.</li>
+<p>Across five years I have managed more than ₹3.2 crore in ad budget. These two studies are shown in full.</p>
+<ul><li><a href="/blog/meta-lead-generation-case-study-otp-verified-leads/">Meta lead generation case study</a>: ₹77,406 spent, 143 leads, cost per lead from ₹732 to ₹511 after OTP verification.</li>
 <li><a href="/blog/seo-case-study-rank-1-google-15-days/">SEO case study</a>: a new course site reached rank 1 on Google India in 15 days, for one low-volume query.</li></ul>
 <p>More brand work is still in progress. Check back in a week or two.</p>
 <h2>All services</h2><div class="chipl">{svc}</div>

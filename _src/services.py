@@ -387,14 +387,14 @@ STACK = {
  'best-digital-marketing-trainer-mentor-india': ('Why it works', 'How I teach', [('Live accounts', 'Real or sample accounts in class, not slides only.'), ('Current methods', 'I run ads and SEO now, so you learn what works this month.'), ('Doubt support', 'Questions are answered after class, and mentoring continues.'), ('Honest promises', 'Placement support, never a guaranteed job.')]),
 }
 CHIPS = {
- 'seo-consultant-india': [('#1', 'Google India in 15 days'), ('DA 0', 'site at launch')],
- 'digital-marketing-consultant-india': [('143', 'leads in the case study'), ('7+', 'years')],
- 'performance-marketing-consultant-india': [('Rs 732 to 511', 'cost per lead in the case'), ('143', 'leads')],
- 'agentic-ai-consultant-india': [('4', 'own AI tools built'), ('7+', 'years')],
- 'marketing-automation-services-india': [('4,000+', 'marketers trained'), ('7+', 'years')],
+ 'seo-consultant-india': [('#1', 'Google India in 15 days'), ('DA 0', 'site at launch'), ('₹3.2 Cr+', 'ad budget managed in 5 years')],
+ 'digital-marketing-consultant-india': [('₹3.2 Cr+', 'ad budget managed in 5 years'), ('7+', 'years'), ('143', 'leads in one case study')],
+ 'performance-marketing-consultant-india': [('₹3.2 Cr+', 'ad budget managed in 5 years'), ('₹732 to ₹511', 'cost per lead in one case study')],
+ 'agentic-ai-consultant-india': [('4', 'own AI tools built'), ('7+', 'years'), ('₹3.2 Cr+', 'ad budget managed in 5 years')],
+ 'marketing-automation-services-india': [('4,000+', 'marketers trained'), ('7+', 'years'), ('₹3.2 Cr+', 'ad budget managed in 5 years')],
  'rapid-product-development-india': [('48 hrs', 'first prototype'), ('30 days', 'to final')],
- 'digital-marketing-training-india': [('4,000+', 'marketers trained'), ('10 Dec', 'next Ads Mentor batch')],
- 'best-digital-marketing-trainer-mentor-india': [('4,000+', 'marketers trained'), ('6', 'LinkedIn recommendations')],
+ 'digital-marketing-training-india': [('4,000+', 'marketers trained'), ('₹3.2 Cr+', 'ad budget managed in 5 years'), ('10 Dec', 'next Ads Mentor batch')],
+ 'best-digital-marketing-trainer-mentor-india': [('4,000+', 'marketers trained'), ('₹3.2 Cr+', 'ad budget managed in 5 years'), ('6', 'LinkedIn recommendations')],
 }
 
 def testimonials():
@@ -442,6 +442,7 @@ def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
         if s['slug'] == 'digital-marketing-training-india':
             body = body.replace('<h2>Why learn from me</h2>', '<h2>What students say</h2>' + testimonials() + '<h2>Why learn from me</h2>')
         if s['slug'] in ('performance-marketing-consultant-india','digital-marketing-consultant-india'):
+            body = '<div class="note"><b>The wider record.</b> Across five years I have managed more than ₹3.2 crore in ad budget. The case below is one account, shown in full with its limits.</div>' + body
             body += '<div class="note"><b>More proof is coming.</b> Work for other brands is still in progress. Check back in a week or two for new results.</div>'
         if s['slug'] == 'digital-marketing-consultant-india':
             body += citychips()
@@ -474,7 +475,7 @@ def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
         urls.append(path)
     cards = ''.join(f'<a class="hc rv" href="/services/{s["slug"]}/"><div class="k">{s["tag"]}</div><h2>{html.escape(s["h1"].split(":")[0])}</h2><p>{html.escape(s["card"])}</p><span class="go">See proof &rarr;</span></a>' for s in SERVICES)
     hub = f'''<main><div class="w"><div class="crumbs"><a href="/">Home</a> / Services</div>
-{hero(['Services', 'India'], 'Digital Marketing and Agentic AI Services: Real Proof, One Person', INDEX_COPY, [('8', 'services'), ('4,000+', 'marketers trained')])}
+{hero(['Services', 'India'], 'Digital Marketing and Agentic AI Services: Real Proof, One Person', INDEX_COPY, [('₹3.2 Cr+', 'ad budget managed in 5 years'), ('4,000+', 'marketers trained')])}
 <div class="answer rv"><b>Short answer</b><p>I am Kailas (KNR) Nath R, a digital marketing and agentic AI consultant in India. I offer SEO, digital marketing consulting, performance marketing, agentic AI and AI integration, marketing automation, rapid product development, training and mentoring. Every service page shows real proof.</p></div>
 <div class="hubg">{cards}</div><div class="prose sec">{citychips()}</div>{closing()}{AUTHOR}</div></main>'''
     g = [{"@type": "CollectionPage", "@id": BASE + "/services/#page", "name": "Digital marketing and agentic AI services in India", "url": BASE + "/services/", "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + "/#kailas"}, "hasPart": [{"@type": "Service", "name": s['h1'], "url": BASE + f"/services/{s['slug']}/"} for s in SERVICES]},
