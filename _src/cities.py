@@ -1,5 +1,5 @@
 import html, json, os
-import deep
+import deep, widgets
 from services import CALL, LI, shell, hero, deck, closing, SERVICES
 
 # One page per tier 1 city. Each carries its own market angle, use cases and FAQ. Remote work is stated plainly.
@@ -84,6 +84,7 @@ def build(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
 <ul><li><a href="/blog/meta-lead-generation-case-study-otp-verified-leads/">Meta lead generation case study</a>: ₹77,406 spent, 143 leads, cost per lead from ₹732 to ₹511 after OTP verification.</li>
 <li><a href="/blog/seo-case-study-rank-1-google-15-days/">SEO case study</a>: a new course site reached rank 1 on Google India in 15 days, for one low-volume query.</li></ul>
 <p>More brand work is still in progress. Check back in a week or two.</p>
+{widgets.tools('india', False)}
 <h2>All services</h2><div class="chipl">{svc}</div>
 <h2>Frequently asked questions</h2>
 {faq_html}
@@ -173,6 +174,7 @@ def build_countries(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
 <ul><li><a href="/blog/meta-lead-generation-case-study-otp-verified-leads/">Meta lead generation case study</a>: ₹77,406 spent, 143 leads, cost per lead from ₹732 to ₹511 after OTP verification.</li>
 <li><a href="/blog/seo-case-study-rank-1-google-15-days/">SEO case study</a>: a new course site reached rank 1 on Google India in 15 days, for one low-volume query.</li></ul>
 <p>More brand work is still in progress. Check back in a week or two.</p>
+{widgets.tools(c['slug'], True)}
 <h2>All services</h2><div class="chipl">{svc}</div>
 <h2>Frequently asked questions</h2>
 {faq_html}
