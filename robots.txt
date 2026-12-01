@@ -1,4 +1,80 @@
+# iamknr.in: everything public is open to search engines and AI search crawlers.
+
+User-agent: Googlebot
+Allow: /
+Disallow: /_src/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /_src/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /_src/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /_src/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /_src/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /_src/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /_src/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /_src/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /_src/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /_src/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /_src/
+
+User-agent: Applebot
+Allow: /
+Disallow: /_src/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /_src/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /_src/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /_src/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /_src/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /_src/
+
+User-agent: YouBot
+Allow: /
+Disallow: /_src/
+
 User-agent: *
 Allow: /
+Disallow: /_src/
 
 Sitemap: https://iamknr.in/sitemap.xml
+# LLM summary: https://iamknr.in/llms.txt

@@ -60,3 +60,6 @@ def svg(slug):
     o+=f'<rect x="920" y="534" width="250" height="56" fill="{RED}" stroke="#fff" stroke-width="2"/><text x="1045" y="568" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" {F}>{e(cards[1])}</text>'
     o+=f'<text x="60" y="590" font-size="16" fill="#8f877a" {F}>iamknr.in/blog</text>'
     return o+'</svg>',alt
+
+CFG['meta-lead-generation-case-study-otp-verified-leads']=(["Meta lead gen","case study"],"OTP verified leads. 30% lower cost per lead.","Meta",["Spend","Leads","CPL","OTP","Report"],("Verify the lead","Show every month"),"A Meta ads hub with spend, leads, cost per lead, OTP and report around it.")
+CFG['seo-case-study-rank-1-google-15-days']=(["SEO case study","rank 1 in 15 days"],"One query. One better page. Honest limits.","SEO",["Query","Page","Schema","Links","Data"],("Fix the page","Report the limits"),"An SEO hub with query, page, schema, links and data around it.")

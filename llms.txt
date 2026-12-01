@@ -1,11 +1,24 @@
 # Kailas (KNR) Nath R
 
-> Kailas (KNR) Nath R is an agentic AI consultant and digital marketing consultant based in India. He runs paid ads, builds AI agents and writes code. Co-founder of Ads Mentor, founder of Dealfox AI CRM, author of a book on social media ads, and has trained more than 4,000 marketers.
+> Kailas (KNR) Nath R is a digital marketing and agentic AI consultant in India, also working as an agentic AI architect and advertising trainer. 7+ years of experience. He plans and runs Meta and Google ads, designs AI agents and automations with human approval steps, and trains marketers. Co-founder of Ads Mentor, founder of Dealfox AI CRM, author of the book The Ad Account Nobody Shows You, and Digital Marketing and Agentic AI Consultant at Big Stone Agency. Based in India.
 
 Home page: https://iamknr.in/
 Contact: https://linkedin.com/in/iamknr/
 
-## Articles
+## What he does
+- Digital marketing consulting in India: paid ads on Meta and Google, funnels, tracking, reporting.
+- Agentic AI consulting and architecture: AI agents, n8n workflows, MCP connections, with limits and review steps.
+- Advertising training through Ads Mentor and AI in Marketing (AIM).
+
+## Case studies (client names removed)
+- [Meta Lead Generation Case Study: How We Cut Cost per Lead 30% on OTP Verified Leads](https://iamknr.in/blog/meta-lead-generation-case-study-otp-verified-leads/): A real Meta Ads case study from India. Ad spend, leads and cost per lead from August to November, what changed when we moved to OTP verified leads, and what we got wrong.
+- [SEO Case Study: How a Brand New Page Reached Rank 1 on Google India in 15 Days](https://iamknr.in/blog/seo-case-study-rank-1-google-15-days/): A real SEO test from India. A new page on a brand new site reached #1 for one low-competition query in 15 days. The workflow, the results, and the honest limits.
+
+## Buyer guides
+- [Best Agentic AI Consultant in India: How to Choose the Right One](https://iamknr.in/blog/best-agentic-ai-consultant-in-india/): How to pick an agentic AI consultant in India. What they do, 9 questions to ask, red flags, cost drivers, a comparison of consultant types and where Kailas (KNR) Nath R fits.
+- [Best Digital Marketing Consultant in India: A Buyer's Guide](https://iamknr.in/blog/best-digital-marketing-consultant-in-india/): How to choose a digital marketing consultant in India. What they do, how they differ from agencies, 10 questions to ask, red flags, pricing models, and where Kailas (KNR) Nath R fits.
+
+## Guides
 - [What Is Agentic AI? A Plain Definition With Real Examples](https://iamknr.in/blog/what-is-agentic-ai/): Agentic AI is software that takes a goal, plans the steps, uses tools and acts with little supervision. Definition, how it works, examples, limits and risks.
 - [Agentic AI in Marketing: What It Is and How to Use It](https://iamknr.in/blog/agentic-ai-in-marketing/): Agentic AI in marketing means AI agents that plan and run marketing tasks toward a goal. Definition, 10 use cases, tools, costs, a rollout plan and the failures to expect.
 - [What Is MCP? Model Context Protocol Explained Without Jargon](https://iamknr.in/blog/what-is-mcp-model-context-protocol/): MCP, the Model Context Protocol, is an open standard that lets AI apps connect to tools and data in one common way. Definition, how it works, examples, security and marketing uses.
@@ -13,21 +26,23 @@ Contact: https://linkedin.com/in/iamknr/
 - [AI in Marketing: What It Means and Where It Actually Helps](https://iamknr.in/blog/ai-in-marketing/): AI in marketing is the use of machine learning and language models to plan, create, target and measure marketing. Definition, 12 examples, tools, a tool stack and the mistakes to avoid.
 - [AI in Advertising: A Working Guide for Meta and Google Ads](https://iamknr.in/blog/ai-in-advertising-meta-google-ads/): AI in advertising is the use of machine learning and AI agents to plan, run and improve paid ads. Learn what Meta and Google automate, where to add your own agents and what to never hand over.
 - [AI Landing Page Development: Build, Test and Improve Pages With AI](https://iamknr.in/blog/ai-landing-page-development/): AI landing page development uses language models and coding agents to write, build and test landing pages faster. A 7 step process, a page checklist, testing ideas and the mistakes that hurt conversions.
-- [Best Agentic AI Consultant in India: How to Choose the Right One](https://iamknr.in/blog/best-agentic-ai-consultant-in-india/): How to pick an agentic AI consultant in India. What they do, 9 questions to ask, red flags, cost drivers, a comparison of consultant types and where Kailas (KNR) Nath R fits.
-- [Best Digital Marketing Consultant in India: A Buyer's Guide](https://iamknr.in/blog/best-digital-marketing-consultant-in-india/): How to choose a digital marketing consultant in India. What they do, how they differ from agencies, 10 questions to ask, red flags, pricing models, and where Kailas (KNR) Nath R fits.
 - [Agentic AI vs AI Agents vs Generative AI: The Difference, Explained for Marketers](https://iamknr.in/blog/agentic-ai-vs-ai-agents-vs-generative-ai/): Agentic AI, AI agents and generative AI are not the same thing. A plain comparison with one worked example, a table, 7 marketing uses, what to buy first and a free readiness checklist.
 - [Agentic AI for Indian SMEs: A Practical Guide With Costs, Use Cases and a 30 Day Plan](https://iamknr.in/blog/agentic-ai-for-indian-smes-automation-guide/): How an Indian small or mid size business can start with agentic AI. Five workflows to automate first, how costs work in rupees, a worked ROI example, a 30 day rollout plan, risks, and a free readiness checklist.
+
+## Things he built
 - [Shika AI: A Desktop Buddy That Types for You and Keeps You on Task](https://iamknr.in/blog/shika-ai-desktop-buddy-hobby-project/): Shika AI is a free, open source desktop buddy with offline voice typing, reminders, tasks and a focus timer. Why I built it and what it taught me about agents.
 - [AdCheck: A Free Chrome Extension That Catches Meta Ad Rejections Before You Publish](https://iamknr.in/blog/adcheck-meta-ad-rejection-checker-chrome-extension/): AdCheck reads your ad in Meta Ads Manager and flags wording likely to be rejected, with the reason and a safer fix. Free, for Indian advertisers.
 - [Programmatic SEO on WordPress: How I Build Pages in Bulk Without Making Thin Content](https://iamknr.in/blog/programmatic-seo-wordpress-plugin-big-seo-programmatic/): How programmatic SEO works, the rules I use to avoid thin pages, and Big SEO Programmatic, my free WordPress plugin with 100+ active installs.
 - [Backstep Updates: A Free WordPress Plugin That Rolls Back Bad Plugin Updates](https://iamknr.in/blog/backstep-updates-wordpress-plugin-rollback/): Backstep Updates saves a copy before every WordPress plugin update, checks your site after, and restores the old version if it breaks. Free, GPL, with limits.
-
-## Profiles
-- [LinkedIn](https://linkedin.com/in/iamknr/)
-- [GitHub](https://github.com/iam-knr/)
-- [Ads Mentor](https://adsmentor.in)
-- [AI in Marketing author page](https://aiinmarketing.in/author/kailasnathr)
 - [AdCheck, Meta ad rejection checker (Chrome extension)](https://adcheck.iamknr.in/)
-- [Backstep Updates, WordPress plugin update rollback](https://backstep.iamknr.in/)
 - [Big SEO Programmatic, WordPress plugin](https://wordpress.org/plugins/knr-pseo-generator/)
 - [Shika AI, the desktop buddy](https://iam-knr.github.io/desktop-buddy/)
+
+## Profiles and related sites
+- [LinkedIn](https://linkedin.com/in/iamknr/)
+- [GitHub](https://github.com/iam-knr/)
+- [WordPress.org profile](https://profiles.wordpress.org/kailasnathr/)
+- [Ads Mentor](https://adsmentor.in)
+- [AI in Marketing (AIM)](https://aiinmarketing.in)
+- [AIM author page](https://aiinmarketing.in/author/kailasnathr)
+- [The book: The Ad Account Nobody Shows You](https://amazon.in/dp/B0HPKN3W3D)

@@ -27,7 +27,7 @@ def page(title,desc,path,body,schema,kw="",ptype="article",img=None):
     img=img or BASE+'/blog/knr.png'
     url=BASE+path
     return f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><!-- Google Tag Manager --><script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','GTM-THB53BBN');</script><!-- End Google Tag Manager --><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="author" content="Kailas (KNR) Nath R">
@@ -47,7 +47,7 @@ def page(title,desc,path,body,schema,kw="",ptype="article",img=None):
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script>
 {FONTS}
 <link rel="stylesheet" href="/blog/blog.css?v=6">
-</head><body>
+</head><body><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THB53BBN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 {HEADER}
 {body}
 {FOOT}
@@ -107,7 +107,7 @@ for a in arts:
 {AUTHOR}
 {relh}</div></main>'''
     fq=faqs(body)
-    graph=[{"@type":"Article","@id":BASE+f"/blog/{a['slug']}/#article","headline":a['h1'],"description":a['desc'],"datePublished":a.get("date",DATE),"dateModified":"2026-11-19","author":{"@id":BASE+"/#kailas"},"publisher":{"@id":BASE+"/#kailas"},"mainEntityOfPage":BASE+f"/blog/{a['slug']}/","image":BASE+f"/blog/{a['slug']}/banner.png","inLanguage":"en-IN","keywords":a['kw'],"wordCount":words},
+    graph=[{"@type":"Article","@id":BASE+f"/blog/{a['slug']}/#article","headline":a['h1'],"description":a['desc'],"datePublished":a.get("date",DATE),"dateModified":"2026-12-01","inLanguage":"en-IN","wordCount":a["words"],"keywords":a["kw"],"articleSection":a["type"],"isPartOf":{"@id":BASE+"/#website"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer","h1"]},"about":{"@id":BASE+"/#kailas"},"author":{"@id":BASE+"/#kailas"},"publisher":{"@id":BASE+"/#kailas"},"mainEntityOfPage":BASE+f"/blog/{a['slug']}/","image":BASE+f"/blog/{a['slug']}/banner.png","inLanguage":"en-IN","keywords":a['kw'],"wordCount":words},
            {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Articles","item":BASE+"/blog/"},{"@type":"ListItem","position":3,"name":a['crumb']}]},PERSON]
     if fq:graph.append({"@type":"FAQPage","mainEntity":fq})
     os.makedirs(f'blog/{a["slug"]}',exist_ok=True)
@@ -122,27 +122,46 @@ idx=f'''<main><div class="wrap"><div class="crumbs"><a href="/">Home</a> / Artic
 g=[{"@type":"CollectionPage","name":"Articles on agentic AI, MCP and AI in marketing","url":BASE+"/blog/","author":{"@id":BASE+"/#kailas"},"hasPart":[{"@type":"Article","headline":a['h1'],"url":BASE+f"/blog/{a['slug']}/"} for a in arts]},PERSON]
 open('blog/index.html','w',encoding='utf8').write(page("Articles on Agentic AI, MCP and AI in Marketing | Kailas (KNR) Nath R","Definition-led guides on agentic AI, Model Context Protocol, AI in marketing, AI in advertising and AI landing pages, by Kailas (KNR) Nath R, an agentic AI consultant in India.","/blog/",idx,{"@context":"https://schema.org","@graph":g},ptype="website"))
 # sitemap, robots, llms
-urls=[("/",1.0,"2026-11-19"),("/blog/",0.9,"2026-11-19")]+[(f"/blog/{a['slug']}/",0.8,a.get("date","2026-11-18") if a.get("date","")>="2026-11-19" else "2026-11-18") for a in arts]
-open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{p}</priority></url>\n' for u,p,d in urls)+'</urlset>\n')
-open('robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
+TODAY="2026-12-01"
+urls=[("/",1.0,TODAY,BASE+"/blog/knr.png"),("/blog/",0.9,TODAY,None)]+[(f"/blog/{a['slug']}/",0.9 if a['type'] in ('Case study','Buyer\'s guide') else 0.8,TODAY,BASE+f"/blog/{a['slug']}/banner.png") for a in arts]
+def sm(u,p,d,img):
+    im=f'<image:image><image:loc>{img}</image:loc></image:image>' if img else ''
+    return f'  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><changefreq>weekly</changefreq><priority>{p}</priority>{im}</url>\n'
+open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+''.join(sm(*u) for u in urls)+'</urlset>\n')
+BOTS=["Googlebot","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Google-Extended","Applebot","Applebot-Extended","DuckDuckBot","Amazonbot","cohere-ai","MistralAI-User","YouBot"]
+open('robots.txt','w').write("# iamknr.in: everything public is open to search engines and AI search crawlers.\n\n"+''.join(f'User-agent: {b}\nAllow: /\nDisallow: /_src/\n\n' for b in BOTS)+f"User-agent: *\nAllow: /\nDisallow: /_src/\n\nSitemap: {BASE}/sitemap.xml\n# LLM summary: {BASE}/llms.txt\n")
+def grp(t):return ''.join(f"- [{a['h1']}]({BASE}/blog/{a['slug']}/): {a['desc']}\n" for a in arts if a['type']==t)
 llms=f'''# Kailas (KNR) Nath R
 
-> Kailas (KNR) Nath R is an agentic AI consultant and digital marketing consultant based in India. He runs paid ads, builds AI agents and writes code. Co-founder of Ads Mentor, founder of Dealfox AI CRM, author of a book on social media ads, and has trained more than 4,000 marketers.
+> Kailas (KNR) Nath R is a digital marketing and agentic AI consultant in India, also working as an agentic AI architect and advertising trainer. 7+ years of experience. He plans and runs Meta and Google ads, designs AI agents and automations with human approval steps, and trains marketers. Co-founder of Ads Mentor, founder of Dealfox AI CRM, author of the book The Ad Account Nobody Shows You, and Digital Marketing and Agentic AI Consultant at Big Stone Agency. Based in India.
 
 Home page: {BASE}/
 Contact: https://linkedin.com/in/iamknr/
 
-## Articles
-'''+''.join(f"- [{a['h1']}]({BASE}/blog/{a['slug']}/): {a['desc']}\n" for a in arts)+f'''
-## Profiles
-- [LinkedIn](https://linkedin.com/in/iamknr/)
-- [GitHub](https://github.com/iam-knr/)
-- [Ads Mentor](https://adsmentor.in)
-- [AI in Marketing author page](https://aiinmarketing.in/author/kailasnathr)
-- [AdCheck, Meta ad rejection checker (Chrome extension)](https://adcheck.iamknr.in/)
-- [Backstep Updates, WordPress plugin update rollback](https://backstep.iamknr.in/)
+## What he does
+- Digital marketing consulting in India: paid ads on Meta and Google, funnels, tracking, reporting.
+- Agentic AI consulting and architecture: AI agents, n8n workflows, MCP connections, with limits and review steps.
+- Advertising training through Ads Mentor and AI in Marketing (AIM).
+
+## Case studies (client names removed)
+{grp('Case study')}
+## Buyer guides
+{grp("Buyer's guide")}
+## Guides
+{''.join(f"- [{a['h1']}]({BASE}/blog/{a['slug']}/): {a['desc']}\n" for a in arts if a['type'] not in ('Case study',"Buyer's guide",'Build log'))}
+## Things he built
+{grp('Build log')}- [AdCheck, Meta ad rejection checker (Chrome extension)](https://adcheck.iamknr.in/)
 - [Big SEO Programmatic, WordPress plugin](https://wordpress.org/plugins/knr-pseo-generator/)
 - [Shika AI, the desktop buddy](https://iam-knr.github.io/desktop-buddy/)
+
+## Profiles and related sites
+- [LinkedIn](https://linkedin.com/in/iamknr/)
+- [GitHub](https://github.com/iam-knr/)
+- [WordPress.org profile](https://profiles.wordpress.org/kailasnathr/)
+- [Ads Mentor](https://adsmentor.in)
+- [AI in Marketing (AIM)](https://aiinmarketing.in)
+- [AIM author page](https://aiinmarketing.in/author/kailasnathr)
+- [The book: The Ad Account Nobody Shows You](https://amazon.in/dp/B0HPKN3W3D)
 '''
 open('llms.txt','w').write(llms)
-print(len(arts),'articles',[ (a['slug'],a['words']) for a in arts])
+print(len(arts),'articles')
