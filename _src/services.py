@@ -310,6 +310,9 @@ SERVICES.append(dict(
         '<li>Reporting and tracking with Google Tag Manager and GA4.</li></ul>'
         '<h2>How a corporate session runs</h2><p>Sessions run online, or offline at your place.</p>'
         + steps([('Call.', 'You share the team, the tools they use and the result you want.'), ('Plan.', 'I send a short agenda and what your team should bring.'), ('Live session.', 'Hands-on work on real accounts or sample accounts, not slides only.'), ('Follow up.', 'Notes, checklists and a short Q and A after the session.')])
+        + '<h2>From the classroom</h2><p>Two photos from live classes I teach. Nothing staged, no stock images.</p>'
+        '<div class="gal"><figure class="gimg"><img src="/svc/img/class-group.jpg" alt="Kailas Nath R with students after a live digital marketing class" loading="lazy" width="1280" height="960"><figcaption>After a live class</figcaption></figure>'
+        '<figure class="gimg"><img src="/svc/img/class-selfie.jpg" alt="Selfie of Kailas Nath R with a batch of digital marketing students" loading="lazy" width="1200" height="900"><figcaption>A batch from a live class</figcaption></figure></div>'
         + '<h2>Why learn from me</h2><ul>'
         '<li>I run paid ads and SEO for brands, so I teach what works this month.</li>'
         '<li>7+ years in digital marketing and 4,000+ marketers trained in live classes.</li>'
@@ -405,7 +408,7 @@ def testimonials():
 SHELL_CSS = '<link rel="stylesheet" href="/blog/blog.css?v=7">'
 def shell(h, region='india'):
     h = h.replace('</head><body>', f'</head><body data-region="{region}" class="sv">', 1)
-    h = h.replace(SHELL_CSS, SHELL_CSS + '<link rel="stylesheet" href="/svc/svc.css?v=5">', 1)
+    h = h.replace(SHELL_CSS, SHELL_CSS + '<link rel="stylesheet" href="/svc/svc.css?v=7">', 1)
     return h.replace('</body>', '<script src="/svc/svc.js?v=2" defer></script></body>', 1)
 
 def hero(eyebrow, h1, dek, chips):
