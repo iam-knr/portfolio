@@ -437,6 +437,8 @@ def build(page, BASE, PERSON, BOOK, AUTHOR, AIMALL, DATE='2026-12-01'):
         body = body.replace('@@AIMLIST@@', aimlist).replace('@@BOOK@@', BOOK).replace('@@TESTIMONIALS@@', testimonials())
         if s['slug'] == 'digital-marketing-training-india':
             body = body.replace('<h2>Why learn from me</h2>', '<h2>What students say</h2>' + testimonials() + '<h2>Why learn from me</h2>')
+        if s['slug'] in ('performance-marketing-consultant-india','digital-marketing-consultant-india'):
+            body += '<div class="note"><b>More proof is coming.</b> Work for other brands is still in progress. Check back in a week or two for new results.</div>'
         faq_html = ''.join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in s['faq'])
         rel = ''.join(f'<a href="/services/{r}/"><span>{by[r]["tag"]}</span>{html.escape(by[r]["h1"].split(":")[0])}</a>' for r in s['related'])
         blogs = ''.join(f'<a href="/blog/{u}/"><span>Read</span>{html.escape(t)}</a>' for t, u in s['blogs'])
