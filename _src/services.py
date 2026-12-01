@@ -24,7 +24,7 @@ SERVICES.append(dict(
     kw='SEO consultant in India, SEO services in India, AI SEO consultant India, SEO expert India, GEO consultant India, AI search optimisation India, programmatic SEO India',
     h1='SEO Consultant in India: Rankings I Can Show You',
     dek='I plan, build and measure SEO for new sites and live brands. The proof below is from a course site that went from nothing to rank 1 on Google India in 15 days, with the limits written next to it.',
-    answer='I am an SEO consultant in India who works one query at a time. On a brand new course site with Domain Authority 0, a page reached #1 on Google India for "vibe marketing course in india" 15 days after launch, and Google\'s AI answer named the course first. That is one low-volume query, so it is a strong test and not a promise. I do the same work for an animation studio and for this site.',
+    answer='I am an SEO consultant in India who works one query at a time. On a brand new course site with Domain Authority 0, a page reached #1 on Google India for "vibe marketing course in india" 15 days after launch, and Google\'s AI answer named the course first. That is one low-volume query, so it is a strong test and not a promise. I use the same method for this site.',
     card='Rank 1 in 15 days on a new site, plus AI search visibility. Real numbers and real limits.',
     body=lambda: (
         '<h2>What I do in SEO</h2><ul>'
@@ -46,7 +46,7 @@ SERVICES.append(dict(
         '<h2>Proof 2: this site</h2>'
         '<p>I built iamknr.in with the same method. It has 17 long articles, Article, FAQ, Breadcrumb and Person schema, a sitemap with images, an llms.txt file and a robots file that lets search and AI crawlers in. When I checked Google India on 1 December 2026, this site was the first organic result for "digital marketing and agentic ai consultant in india". Results change by location and by day, so check it yourself.</p>'
         '<h2>Proof 3: client SEO in progress</h2>'
-        '<p>For an animation studio I run the SEO on a one service, one page structure, with pillar pages and case studies. It is in progress, so I am not quoting results yet. When they are real, they will be added here.</p>'
+        '<p>More brand work is still in progress, including SEO for other brands. I will add results here once they are real. Check back in a week or two.</p>'
         '<h2>AIM articles on this topic</h2><p>These are on aiinmarketing.in and come from the same work.</p>'
         + '@@AIMLIST@@'
         '<h2>How an SEO engagement runs</h2>'
@@ -118,8 +118,8 @@ SERVICES.append(dict(
     answer='I run performance marketing for brands in India on Meta and Google, with a written media plan before any spend. In one real account, an animation studio, I spent ₹77,406 from August to 24 November 2026 for 143 Meta reported leads. After moving to OTP verified leads, cost per lead fell 30%, from ₹732 to ₹511. August was the worst month at ₹1,860 per lead, and it is in the table.',
     card='A real brief with spend, leads and cost per lead, and how I plan media.',
     body=lambda: (
-        '<h2>The brief: Aadhya Animatics</h2>'
-        '<p>Aadhya Animatics is an animation studio in India. The goal was lead generation from two groups: brands and product companies, and real estate. I run its Meta Ads, and the Google Search campaigns, through Big Stone Agency. All ads run in India only.</p>'
+        '<h2>The brief: an animation studio</h2>'
+        '<p>The client is an animation studio in India. The goal was lead generation from two groups: brands and product companies, and real estate. I run its Meta Ads, and the Google Search campaigns, through Big Stone Agency. All ads run in India only.</p>'
         + pf([('₹77,406', 'Meta spend, Aug to 24 Nov 2026'), ('143', 'Leads reported by Meta'), ('₹732 to ₹511', 'Cost per lead on OTP campaigns, 30% lower'), ('₹421', 'Cost per lead for brands in the last 7 days')])
         + tbl(['Period', 'Spend', 'Leads', 'Cost per lead', 'What happened'], [
             ['July', '₹8,517', '13', '₹655', 'First agency campaigns, live from 23 July'],
@@ -308,7 +308,7 @@ SERVICES.append(dict(
         '<li>Agentic AI and n8n for marketers: first agents, limits and approvals.</li>'
         '<li>SEO and AI search visibility for content teams.</li>'
         '<li>Reporting and tracking with Google Tag Manager and GA4.</li></ul>'
-        '<h2>How a corporate session runs</h2>'
+        '<h2>How a corporate session runs</h2><p>Sessions run online, or offline at your place.</p>'
         + steps([('Call.', 'You share the team, the tools they use and the result you want.'), ('Plan.', 'I send a short agenda and what your team should bring.'), ('Live session.', 'Hands-on work on real accounts or sample accounts, not slides only.'), ('Follow up.', 'Notes, checklists and a short Q and A after the session.')])
         + '<h2>Why learn from me</h2><ul>'
         '<li>I run paid ads and SEO for brands, so I teach what works this month.</li>'
@@ -320,7 +320,7 @@ SERVICES.append(dict(
         ('Do you offer corporate digital marketing training in India?', 'Yes. I run team sessions on Meta ads, Google ads, AI in marketing, agentic AI and SEO, built around your accounts. Book a corporate session to start.'),
         ('Can I book a one on one session?', 'Yes. Book an hour on Topmate and bring your ad account, your questions or your career plan.'),
         ('What is the difference between Ads Mentor and AIM?', 'Ads Mentor is a live digital marketing training with an agency internship. AIM is a live AI digital marketing course with AI in every module. Both are live and online. See each site for fees and dates.'),
-        ('Is the training online or in person?', 'The courses are live online. Corporate sessions can be online or at your office, depending on the city and team size.'),
+        ('Is the training online or in person?', 'The courses are live online. Corporate sessions can be online or offline at your place, depending on the team and location.'),
         ('Where can I get the book?', 'At books.iamknr.in. It is called The Ad Account Nobody Shows You and covers Meta, LinkedIn, TikTok, Snapchat and X.'),
         ('Do you guarantee a job after the course?', 'No training can honestly guarantee that. The programs offer placement support such as interview prep and application help, and the details are on each site.')],
     related=['best-digital-marketing-trainer-mentor-india', 'digital-marketing-consultant-india', 'seo-consultant-india'],
