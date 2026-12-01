@@ -1,0 +1,64 @@
+{
+ "source": "Google Keyword Planner, location India, Nov 2025 to Oct 2026, read 1 Dec 2026",
+ "avg_monthly_searches": {
+  "digital marketing consultant hyderabad": 390,
+  "digital marketing consultant in india": 320,
+  "digital marketing consultant bangalore": 210,
+  "digital marketing consultant chennai": 210,
+  "digital marketing consultant delhi": 170,
+  "digital marketing consultant pune": 110,
+  "digital marketing consultant mumbai": 70,
+  "seo expert in bangalore": 480,
+  "seo consultant mumbai": 170,
+  "seo consultant delhi": 20,
+  "seo consultant bangalore": 10,
+  "performance marketing agency bangalore": 210,
+  "digital marketing freelancer bangalore": 30,
+  "digital marketing freelancer mumbai": 30,
+  "best digital marketing trainer in india": 70,
+  "digital marketing mentor": 70,
+  "digital marketing trainer in india": 20,
+  "digital marketing trainer bangalore": 10,
+  "digital marketing trainer mumbai": 10,
+  "no data (under 10 or too new)": [
+   "agentic ai consultant india",
+   "ai marketing consultant india",
+   "geo consultant india",
+   "ai consultant bangalore",
+   "digital marketing coach india",
+   "marketing automation consultant india",
+   "performance marketing consultant mumbai",
+   "digital marketing consultant bengaluru"
+  ]
+ },
+ "cpc_top_of_page_inr": {
+  "digital marketing consultant bangalore": "104-301",
+  "digital marketing consultant hyderabad": "45-138",
+  "digital marketing consultant chennai": "40-87",
+  "digital marketing consultant delhi": "57-116",
+  "digital marketing consultant in india": "18-63",
+  "seo consultant mumbai": "46-213",
+  "seo expert in bangalore": "146-292",
+  "performance marketing agency bangalore": "52-244",
+  "best digital marketing trainer in india": "54-201"
+ },
+ "gulf_uk_us": {
+  "note": "Keyword Planner, UAE and Saudi locations, 1 Dec 2026. Saudi, Oman, Qatar, UK and US phrases return no data or ~10/month.",
+  "uae": {
+   "seo consultant dubai": 170,
+   "ai consultant dubai": 50,
+   "digital marketing consultant dubai": 30,
+   "geo consultant dubai": 10,
+   "digital marketing consultant uae": 10
+  },
+  "saudi": "no data for riyadh/jeddah/saudi consultant phrases",
+  "uk": {
+   "seo consultant london": 10,
+   "seo consultant uk": 10
+  },
+  "cpc_inr": {
+   "seo consultant dubai": "1149-3507",
+   "ai consultant dubai": "431-880"
+  }
+ }
+}

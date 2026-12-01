@@ -405,7 +405,7 @@ def testimonials():
 SHELL_CSS = '<link rel="stylesheet" href="/blog/blog.css?v=7">'
 def shell(h, region='india'):
     h = h.replace('</head><body>', f'</head><body data-region="{region}" class="sv">', 1)
-    h = h.replace(SHELL_CSS, SHELL_CSS + '<link rel="stylesheet" href="/svc/svc.css?v=2">', 1)
+    h = h.replace(SHELL_CSS, SHELL_CSS + '<link rel="stylesheet" href="/svc/svc.css?v=4">', 1)
     return h.replace('</body>', '<script src="/svc/svc.js?v=1" defer></script></body>', 1)
 
 def hero(eyebrow, h1, dek, chips):

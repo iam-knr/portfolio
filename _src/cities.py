@@ -1,4 +1,5 @@
 import html, json, os
+import deep
 from services import CALL, LI, shell, hero, deck, closing, SERVICES
 
 # One page per tier 1 city. Each carries its own market angle, use cases and FAQ. Remote work is stated plainly.
@@ -65,7 +66,7 @@ def build(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
         dek = f'I work with {n} businesses remotely from India: SEO, performance marketing, automation and training, with real numbers and the limits written next to them.'
         answer = f'I am Kailas (KNR) Nath R, a digital marketing and agentic AI consultant based in India. I work with businesses in {n} remotely by video call, and can run on-site sessions by agreement. I cover SEO, Meta and Google ads, marketing automation, agentic AI and training, and every service page shows real proof.'
         inds = ''.join(f'<li><b>{html.escape(a)}.</b> {html.escape(b)}</li>' for a, b in c['inds'])
-        faq = c['faq'] + [('How do you work with clients outside your city?', 'From India, over video calls, shared dashboards and chat. Most digital marketing work needs your accounts and data, not a meeting room, so location does not slow it down.')]
+        faq = c['faq'] + deep.deep_faq(c['slug']) + [('How do you work with clients outside your city?', 'From India, over video calls, shared dashboards and chat. Most digital marketing work needs your accounts and data, not a meeting room, so location does not slow it down.')]
         faq_html = ''.join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faq)
         svc = ''.join(f'<a href="/services/{s["slug"]}/">{html.escape(s["h1"].split(":")[0])}</a>' for s in SERVICES)
         near = ''.join(f'<a href="/digital-marketing-consultant-{x}/">{by[x]["name"]}</a>' for x in c['near'])
@@ -76,6 +77,7 @@ def build(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
 <article class="sec prose" id="proof">
 <h2>Digital marketing in {html.escape(n)}</h2>
 <p>{html.escape(c['intro'])}</p>
+{deep.deep_html(c['slug'])}
 <h2>Where it applies</h2><ul>{inds}</ul>
 <h2>Proof you can check</h2>
 <p>Across five years I have managed more than ₹3.2 crore in ad budget. These two studies are shown in full.</p>
@@ -153,7 +155,7 @@ def build_countries(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
         dek = f'I work with businesses in {c["full"]} from India: AI search, SEO, performance marketing, automation and training. {c["tz"]}'
         answer = f'I am Kailas (KNR) Nath R, a digital marketing and agentic AI consultant based in India. I work remotely with businesses in {c["full"]}, including {c["where"]}. I cover AI search and SEO, Meta and Google ads, automation, agentic AI and training. I have managed more than ₹3.2 crore in ad budget over five years. {c["tz"]}'
         inds = ''.join(f'<li><b>{html.escape(a)}.</b> {html.escape(b)}</li>' for a, b in c['inds'])
-        faq = c['faq'] + [('How do we work together from different countries?', 'Over video calls, shared dashboards and chat, using your own accounts so you keep ownership. I send written updates and a monthly report, and I tell you plainly what is not working.'), ('Do you have a local office or team in ' + nm + '?', 'No. I work from India. For most digital marketing work that does not matter, because the work is done in your accounts and data. If you need people on the ground, I will say so.')]
+        faq = c['faq'] + deep.deep_faq(c['slug']) + [('How do we work together from different countries?', 'Over video calls, shared dashboards and chat, using your own accounts so you keep ownership. I send written updates and a monthly report, and I tell you plainly what is not working.'), ('Do you have a local office or team in ' + nm + '?', 'No. I work from India. For most digital marketing work that does not matter, because the work is done in your accounts and data. If you need people on the ground, I will say so.')]
         faq_html = ''.join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faq)
         svc = ''.join(f'<a href="/services/{s["slug"]}/">{html.escape(s["h1"].split(":")[0])}</a>' for s in SERVICES)
         near = ''.join(f'<a href="/digital-marketing-consultant-{x}/">{by[x]["name"]}</a>' for x in c['near']) + '<a href="/services/">All services</a><a href="/digital-marketing-consultant-mumbai/">India cities</a>'
@@ -164,6 +166,7 @@ def build_countries(page, BASE, PERSON, AUTHOR, DATE='2026-12-01'):
 <article class="sec prose" id="proof">
 <h2>Digital marketing for {html.escape(nm)} businesses</h2>
 <p>{html.escape(c['intro'])}</p>
+{deep.deep_html(c['slug'])}
 <h2>Where it applies</h2><ul>{inds}</ul>
 <h2>Proof you can check</h2>
 <p>Across five years I have managed more than ₹3.2 crore in ad budget. These two studies are shown in full, with their limits.</p>
