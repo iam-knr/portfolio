@@ -118,7 +118,7 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 #what-i-do .prog i{width:120px;height:2px;background:rgba(235,231,223,.18);position:relative}
 #what-i-do .prog i::after{content:"";position:absolute;inset:0;background:var(--red2);transform-origin:left;transform:scaleX(var(--p))}
 #what-i-do .hint{position:absolute;right:clamp(20px,4vw,56px);top:64px;z-index:3;text-align:right}
-@media(max-width:800px){#what-i-do .sec{height:auto;min-height:0;padding:60px 20px}
+@media(max-width:1100px){#what-i-do .sec{height:auto;min-height:0;padding:60px 20px}
 #what-i-do .left{position:relative;left:0;top:0;bottom:auto;width:auto}
 #what-i-do .stage,#what-i-do .prog,#what-i-do .hint{display:none}
 #what-i-do .item{opacity:1;grid-template-columns:1fr}
@@ -188,7 +188,7 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 #training .qt{display:inline-flex;gap:14px;animation:none}
 #training .q{display:inline-block;white-space:normal;width:320px;vertical-align:top;background:rgba(235,231,223,.05);border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.45}
 #training .q b{display:block;margin-top:8px;font:600 11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--red2)}
-@media(max-width:860px){#training .sec{grid-template-columns:1fr}
+@media(max-width:1100px){#training .sec{grid-template-columns:1fr}
 #training .l{min-height:520px}
 #training .ph{width:280px;height:210px;left:-140px;top:-50px}
 #training .ways{grid-template-columns:1fr}
@@ -227,7 +227,7 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 #tools .dock{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);z-index:6;display:flex;gap:8px;padding:8px;border-radius:18px;background:rgba(235,231,223,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 #tools .dock span{width:46px;height:46px;border-radius:12px;background:#231b18;display:grid;place-items:center;font:700 12px/1 var(--mono);color:var(--paper)}
 #tools .dock span.r{background:var(--red)}
-@media(max-width:860px){#tools .sec{height:auto;min-height:0;padding:60px 16px 30px}
+@media(max-width:1100px){#tools .sec{height:auto;min-height:0;padding:60px 16px 30px}
 #tools .head{position:relative;left:0;top:0}
 #tools .desk{position:relative;perspective:none;display:flex;flex-direction:column;gap:12px;margin-top:24px}
 #tools .w{position:relative!important;left:auto!important;top:auto!important;width:auto!important;transform:none!important;opacity:1!important}
@@ -266,7 +266,7 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 #how-i-work .st .you b{font:600 11px/1 var(--mono);text-transform:uppercase;color:var(--red2);margin-right:6px}
 #how-i-work .st.on .you{display:inline-block}
 #how-i-work .cta{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
-@media(max-width:860px){#how-i-work .sec{grid-template-columns:1fr}
+@media(max-width:1100px){#how-i-work .sec{grid-template-columns:1fr}
 #how-i-work .rule{opacity:1;grid-template-columns:1fr}
 #how-i-work .st{opacity:1}
 #how-i-work .st .you{display:inline-block}}
@@ -294,7 +294,7 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 #where-i-work .cap{position:absolute;left:28px;bottom:26px;font:500 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(235,231,223,.5)}
 #where-i-work .live{position:absolute;right:28px;top:28px;text-align:right;font:500 12px/1.6 var(--mono);color:rgba(235,231,223,.7)}
 #where-i-work .live b{color:var(--paper)}
-@media(max-width:860px){#where-i-work .sec{grid-template-columns:1fr}
+@media(max-width:1100px){#where-i-work .sec{grid-template-columns:1fr}
 #where-i-work .r{min-height:420px;order:-1}}
 /* faq */
 #faq{background:var(--dark);color:var(--paper);}
@@ -362,10 +362,17 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 #contact-wrap .built{display:flex;align-items:center;gap:8px}
 #contact-wrap .built img{width:13px;height:32px}
 #contact-wrap .name{margin-top:30px;font:800 13.6vw/.78 var(--h);font-stretch:125%;letter-spacing:-.05em;text-transform:uppercase;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(235,231,223,.18);user-select:none}
-@media(max-width:960px){#contact-wrap .ways{grid-template-columns:1fr}
+@media(max-width:1100px){#contact-wrap .ways{grid-template-columns:1fr}
 #contact-wrap .fgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){#contact-wrap form{grid-template-columns:1fr}
-#contact-wrap .fgrid{grid-template-columns:1fr}}</style>
+#contact-wrap .fgrid{grid-template-columns:1fr}}
+/* QA fixes */
+#hero .nav{position:relative;z-index:8}#hero .nav .links{mix-blend-mode:normal;color:var(--paper);background:rgba(11,9,8,.88);backdrop-filter:blur(8px);border-radius:999px;padding:10px 20px}
+@media(max-width:760px){#hero .left{background:var(--paper);border-radius:18px;padding:16px 16px 18px;left:12px;right:12px;top:70px;box-shadow:0 12px 40px rgba(0,0,0,.35)}#hero .left .disp{font-size:34px}}
+@media(min-width:1101px){#what-i-do{height:260vh}#what-i-do .sec{position:sticky;top:0}}
+#contact-wrap .name{font-size:10.2vw}
+#tools .out{height:200px}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THB53BBN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>

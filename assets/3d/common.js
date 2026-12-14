@@ -6,7 +6,7 @@ window.KNR=(function(){
     window.renderAt=function(t){jobs.forEach(function(j){j.draw(t)})};
     if(started)return;started=true;
     (function loop(now){var t=(now-t0)/1000;jobs.forEach(function(j){if(vis(j.root)&&(!calm||!j.once)){try{j.draw(calm?2:t)}catch(e){}j.once=true}});requestAnimationFrame(loop)})(t0)};
-  api.prog=function(root){var b=root.getBoundingClientRect();return Math.min(1,Math.max(0,(innerHeight*0.6-b.top)/Math.max(1,b.height-innerHeight*0.2)))};
+  api.prog=function(root){var b=root.getBoundingClientRect();if(root.offsetHeight>innerHeight*1.6&&getComputedStyle(root.firstElementChild).position==='sticky')return Math.min(1,Math.max(0,-b.top/(b.height-innerHeight)));return Math.min(1,Math.max(0,(innerHeight*0.6-b.top)/Math.max(1,b.height-innerHeight*0.2)))};
   api.addWA=function(el){if(el&&!el.querySelector('svg'))el.insertAdjacentHTML('afterbegin',api.WA)};
   addEventListener('pointermove',function(e){api.mouse.x=e.clientX/innerWidth*2-1;api.mouse.y=e.clientY/innerHeight*2-1});
   api.ease=function(x){x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)};
