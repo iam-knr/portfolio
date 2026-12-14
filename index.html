@@ -271,31 +271,27 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 #how-i-work .st{opacity:1}
 #how-i-work .st .you{display:inline-block}}
 /* where-i-work */
-#where-i-work{background:var(--dark);color:var(--paper);}
-#where-i-work .sec{display:grid;grid-template-columns:46% 54%;min-height:100vh;overflow:hidden}
-#where-i-work .l{background:var(--paper);color:var(--ink);padding:80px clamp(24px,4vw,64px) 56px;min-width:0;background-image:radial-gradient(rgba(21,18,16,.11) 1px,transparent 1px);background-size:26px 26px}
-#where-i-work .r{position:relative;min-width:0;min-height:640px}
+#where-i-work .w7{display:grid;grid-template-columns:46% 54%;height:100vh;min-height:620px;max-height:1100px;overflow:hidden;background:var(--dark)}
+#where-i-work .l{background:var(--paper);color:var(--ink);padding:clamp(28px,7vh,72px) clamp(20px,4vw,64px);display:flex;flex-direction:column;justify-content:center;min-width:0;background-image:radial-gradient(rgba(21,18,16,.11) 1px,transparent 1px);background-size:26px 26px}
 #where-i-work .kick{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--red)}
-#where-i-work h2{font:800 clamp(28px,3vw,50px)/.94 var(--h);font-stretch:118%;letter-spacing:-.035em;text-transform:uppercase;margin-top:14px;max-width:16ch}
+#where-i-work h2{font:800 clamp(24px,min(2.7vw,5vh),46px)/.95 var(--h);font-stretch:118%;letter-spacing:-.035em;text-transform:uppercase;margin-top:12px;max-width:18ch}
 #where-i-work h2 em{font:400 1.05em/.8 Serif;font-style:italic;text-transform:none;color:var(--red)}
-#where-i-work .l p.i{margin-top:14px;color:#4a423d;font-size:15px;max-width:46ch}
-#where-i-work .idx{margin-top:24px;border-top:1.5px solid var(--ink)}
-#where-i-work .idx a{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(21,18,16,.15);transition:padding .25s}
-#where-i-work .idx a:hover,#where-i-work .idx a.on{padding-left:10px}
-#where-i-work .idx b{font:800 clamp(20px,1.9vw,28px)/1 var(--h);font-stretch:112%;letter-spacing:-.02em}
-#where-i-work .idx a.hl b{color:var(--red)}
-#where-i-work .idx span{font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:#7a6f67;margin-left:auto}
-#where-i-work .idx i{font:600 10px/1 var(--mono);text-transform:uppercase;padding:4px 7px;border-radius:999px;background:#ffd84a;color:var(--ink);font-style:normal}
-#where-i-work .idx.any{margin-top:14px;border-top:0}
-#where-i-work .idx.any a{background:var(--ink);color:var(--paper);padding:12px 14px;border-radius:12px;border:0}
-#where-i-work .idx.any span{color:#ffd84a}
-#where-i-work .grp{font:600 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--red);margin-top:18px}
+#where-i-work .i{margin-top:12px;color:#4a423d;font-size:clamp(13px,1.9vh,15px);max-width:48ch}
+#where-i-work .grp{font:600 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--red);margin:clamp(12px,2.4vh,22px) 0 8px}
+#where-i-work .grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink)}
+#where-i-work .grid a{font:700 clamp(14px,min(1.3vw,2.3vh),19px)/1 var(--h);font-stretch:108%;padding:clamp(7px,1.3vh,11px) 4px;border-bottom:1px solid rgba(21,18,16,.15);display:flex;align-items:center;gap:6px;transition:color .2s,padding .2s}
+#where-i-work .grid a:hover,#where-i-work .grid a.on{color:var(--red);padding-left:10px}
+#where-i-work .grid a.hl{color:var(--red)}
+#where-i-work .grid i{font:600 9px/1 var(--mono);text-transform:uppercase;font-style:normal;padding:3px 6px;border-radius:999px;background:#ffd84a;color:var(--ink)}
+#where-i-work .any{margin-top:clamp(12px,2.4vh,20px);display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:var(--paper);padding:12px 16px;border-radius:12px;font:700 16px/1 var(--h)}
+#where-i-work .any span{font:600 11px/1 var(--mono);text-transform:uppercase;color:#ffd84a}
+#where-i-work .r{position:relative;min-width:0}
 #where-i-work canvas.g{position:absolute;inset:0;width:100%;height:100%}
-#where-i-work .cap{position:absolute;left:28px;bottom:26px;font:500 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(235,231,223,.5)}
 #where-i-work .live{position:absolute;right:28px;top:28px;text-align:right;font:500 12px/1.6 var(--mono);color:rgba(235,231,223,.7)}
 #where-i-work .live b{color:var(--paper)}
-@media(max-width:1100px){#where-i-work .sec{grid-template-columns:1fr}
-#where-i-work .r{min-height:420px;order:-1}}
+#where-i-work .cap{position:absolute;left:28px;bottom:26px;font:500 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:rgba(235,231,223,.5)}
+@media(max-width:1100px){#where-i-work .w7{grid-template-columns:1fr;height:auto;max-height:none}#where-i-work .r{height:420px;order:-1}}
+@media(max-width:480px){#where-i-work .grid{grid-template-columns:repeat(2,1fr)}#where-i-work .r{height:340px}}
 /* faq */
 #faq{background:var(--dark);color:var(--paper);}
 #faq .sec{padding:88px clamp(20px,4vw,64px);display:grid;grid-template-columns:40% 60%;overflow:clip}
@@ -491,15 +487,16 @@ html{scroll-behavior:smooth}body{background:#0b0908;overflow-x:clip}.kx{position
 </section>
 </div>
 <div id="where-i-work" class="kx">
-<section class="sec" aria-labelledby="where-i-work-wh-h">
-  <div class="l">
-    <p class="kick">07 — Where I work</p>
-    <h2 id="where-i-work-wh-h">Digital marketing consultant in <em>Bangalore</em>, Kerala &amp; across India</h2>
-    <p class="i">I'm based in India and work remotely with clients anywhere in the world. Team training can also run at your office.</p>
-    <p class="grp">India</p><div class="idx" id="where-i-work-in"><a href="/digital-marketing-consultant-bengaluru/" class="hl on"><b>Bangalore</b><span>IST</span></a><a href="/digital-marketing-consultant-kerala/" class="hl"><b>Kerala</b><i>new page</i><span>IST</span></a><a href="/digital-marketing-consultant-hyderabad/" class=""><b>Hyderabad</b><span>IST</span></a><a href="/digital-marketing-consultant-chennai/" class=""><b>Chennai</b><span>IST</span></a><a href="/digital-marketing-consultant-mumbai/" class=""><b>Mumbai</b><span>IST</span></a><a href="/digital-marketing-consultant-delhi-ncr/" class=""><b>Delhi NCR</b><span>IST</span></a><a href="/digital-marketing-consultant-pune/" class=""><b>Pune</b><span>IST</span></a><a href="/digital-marketing-consultant-kolkata/" class=""><b>Kolkata</b><span>IST</span></a><a href="/digital-marketing-consultant-ahmedabad/" class=""><b>Ahmedabad</b><span>IST</span></a></div>
-    <p class="grp">Remote, abroad</p><div class="idx" id="where-i-work-ab"><a href="/digital-marketing-consultant-uae/" class=""><b>UAE</b><span>GST</span></a><a href="/digital-marketing-consultant-saudi-arabia/" class=""><b>Saudi Arabia</b><span>AST</span></a><a href="/digital-marketing-consultant-qatar/" class=""><b>Qatar</b><span>AST</span></a><a href="/digital-marketing-consultant-oman/" class=""><b>Oman</b><span>GST</span></a><a href="/digital-marketing-consultant-uk/" class=""><b>UK</b><span>GMT</span></a><a href="/digital-marketing-consultant-usa/" class=""><b>USA</b><span>ET</span></a></div><div class="idx any"><a href="/#contact"><b>Anywhere else</b><span>Remote · worldwide ↗</span></a></div>
-  </div>
-  <div class="r"><canvas class="g" aria-hidden="true" width="778" height="1319"></canvas><div class="live" id="where-i-work-live"><b>IST 16:00</b><br>GST 14:30 · GMT 10:30 · ET 05:30</div><p class="cap">Based in India. Working anywhere.<br>No borders drawn, just signal.</p></div>
+<section class="w7" aria-labelledby="where-i-work-h">
+ <div class="l">
+  <p class="kick">07 — Where I work</p>
+  <h2 id="where-i-work-h">Digital marketing consultant in <em>Bangalore</em>, Kerala &amp; across India</h2>
+  <p class="i">I'm based in India and work remotely with clients anywhere in the world. Team training can also run at your office.</p>
+  <p class="grp">India</p><nav class="grid" aria-label="India city pages"><a href="/digital-marketing-consultant-bengaluru/" class="hl" title="Digital marketing consultant in Bangalore">Bangalore</a><a href="/digital-marketing-consultant-kerala/" class="hl" title="Digital marketing consultant in Kerala">Kerala<i>new</i></a><a href="/digital-marketing-consultant-hyderabad/" class="" title="Digital marketing consultant in Hyderabad">Hyderabad</a><a href="/digital-marketing-consultant-chennai/" class="" title="Digital marketing consultant in Chennai">Chennai</a><a href="/digital-marketing-consultant-mumbai/" class="" title="Digital marketing consultant in Mumbai">Mumbai</a><a href="/digital-marketing-consultant-delhi-ncr/" class="" title="Digital marketing consultant in Delhi NCR">Delhi NCR</a><a href="/digital-marketing-consultant-pune/" class="" title="Digital marketing consultant in Pune">Pune</a><a href="/digital-marketing-consultant-kolkata/" class="" title="Digital marketing consultant in Kolkata">Kolkata</a><a href="/digital-marketing-consultant-ahmedabad/" class="" title="Digital marketing consultant in Ahmedabad">Ahmedabad</a></nav>
+  <p class="grp">Remote, abroad</p><nav class="grid" aria-label="International pages"><a href="/digital-marketing-consultant-uae/" class="" title="Digital marketing consultant in UAE">UAE</a><a href="/digital-marketing-consultant-saudi-arabia/" class="" title="Digital marketing consultant in Saudi Arabia">Saudi Arabia</a><a href="/digital-marketing-consultant-qatar/" class="" title="Digital marketing consultant in Qatar">Qatar</a><a href="/digital-marketing-consultant-oman/" class="" title="Digital marketing consultant in Oman">Oman</a><a href="/digital-marketing-consultant-uk/" class="" title="Digital marketing consultant in UK">UK</a><a href="/digital-marketing-consultant-usa/" class="" title="Digital marketing consultant in USA">USA</a></nav>
+  <a class="any" href="#contact"><b>Anywhere else</b><span>Remote · worldwide ↗</span></a>
+ </div>
+ <div class="r"><canvas class="g" aria-hidden="true"></canvas><div class="live" aria-hidden="true"></div><p class="cap">Based in India. Working anywhere.</p></div>
 </section>
 </div>
 <div id="faq" class="kx">
@@ -697,41 +694,41 @@ KNR.run(ROOT,function(t){var p=KNR.prog(ROOT);
 
 })(document.getElementById("how-i-work"));
 (function(ROOT){
-
-function row(p){return '<a href="/'+p[1]+'/" class="'+(p[6]?'hl':'')+'"><b>'+p[0]+'</b>'+(p[7]?'<i>'+p[7]+'</i>':'')+'<span>'+p[2]+'</span></a>'}
-document.getElementById('where-i-work-in').innerHTML=PLACES.filter(function(p){return p[2]==='IST'}).map(row).join('');
-document.getElementById('where-i-work-ab').innerHTML=PLACES.filter(function(p){return p[2]!=='IST'}).map(row).join('');
-var cv=ROOT.querySelector('canvas.g'),x,W,H;function size(){x=KNR.fit(cv);W=cv.clientWidth;H=cv.clientHeight}size();addEventListener('resize',size);
-var R2D=Math.PI/180,home=[12.97,77.59];
-// uniform sphere of dots (no land, no borders)
-var sph=[];for(var i=0;i<9000;i++){var y=1-(i/8999)*2,r=Math.sqrt(1-y*y),th=i*2.39996;sph.push([Math.cos(th)*r,y,Math.sin(th)*r])}
-function v3(lat,lon){lat*=R2D;lon*=R2D;return [Math.cos(lat)*Math.sin(lon),Math.sin(lat),Math.cos(lat)*Math.cos(lon)]}
-var rows=[].slice.call(ROOT.querySelectorAll('.idx a'));
+var C=[['Bangalore',12.97,77.59,1],['Kerala',10.0,76.3,1],['Hyderabad',17.39,78.49],['Chennai',13.08,80.27],['Mumbai',19.08,72.88],['Delhi NCR',28.61,77.21],['Pune',18.52,73.86],['Kolkata',22.57,88.36],['Ahmedabad',23.02,72.57],['UAE',25.2,55.27],['Saudi Arabia',24.71,46.68],['Qatar',25.29,51.53],['Oman',23.59,58.41],['UK',51.5,-0.12],['USA',40.71,-74.0]];
+var ANY=[[1.35,103.8],[-33.9,151.2],[35.7,139.7],[-23.5,-46.6],[6.5,3.4],[52.5,13.4],[43.7,-79.4],[-1.3,36.8]];
+var R='  .,:;=+*x#%@',cv=ROOT.querySelector('canvas.g'),x,W,H,links=[].slice.call(ROOT.querySelectorAll('.grid a'));
+function size(){x=KNR.fit(cv);W=cv.clientWidth;H=cv.clientHeight}size();addEventListener('resize',size);
+var D=Math.PI/180;function v3(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+function clk(o,t){var d=new Date(Date.now()+o*3600000);return('0'+d.getUTCHours()).slice(-2)+':'+('0'+d.getUTCMinutes()).slice(-2)}
+var live=ROOT.querySelector('.live'),lt=0;
 KNR.run(ROOT,function(t){
-  var p=KNR.prog(ROOT);
-  var rot=-58*R2D+Math.sin(t*0.25)*0.06,tilt=-0.42;
-  var cr=Math.cos(rot),sr=Math.sin(rot),ct=Math.cos(tilt),st=Math.sin(tilt);
-  function pr(v){var X=v[0]*cr+v[2]*sr,Z=-v[0]*sr+v[2]*cr,Y=v[1]*ct-Z*st;Z=v[1]*st+Z*ct;return [X,Y,Z]}
-  var S=Math.max(W,H)*0.95,hq0=pr(v3(home[0],home[1]));var cx=W*0.62-hq0[0]*S,cy=H*0.62+hq0[1]*S;x.clearRect(0,0,W,H);
-  x.strokeStyle='rgba(235,231,223,.08)';x.beginPath();x.arc(cx,cy,S,0,6.283);x.stroke();
-  sph.forEach(function(v){var q=pr(v);if(q[2]<0)return;x.fillStyle='rgba(235,231,223,'+(0.12+q[2]*0.35)+')';var X=cx+q[0]*S,Y=cy-q[1]*S;if(X<-2||Y<-2||X>W+2||Y>H+2)return;x.fillRect(X,Y,1.6,1.6)});
-  var hv=v3(home[0],home[1]),hq=pr(hv),active=Math.floor(p*PLACES.length);
-  PLACES.forEach(function(pl,i){if(i===0)return;var tv=v3(pl[4],pl[5]);
-    var draw=Math.min(1,Math.max(0,(p*PLACES.length-i+1)));
-    x.beginPath();var first=true;
-    for(var s=0;s<=40*draw;s++){var u=s/40,m=[hv[0]*(1-u)+tv[0]*u,hv[1]*(1-u)+tv[1]*u,hv[2]*(1-u)+tv[2]*u],L=Math.hypot(m[0],m[1],m[2]),lift=1+Math.sin(u*Math.PI)*0.08*(pl[2]==='IST'?0.5:1);
-      var q=pr([m[0]/L*lift,m[1]/L*lift,m[2]/L*lift]);if(q[2]<-0.15){first=true;continue}
-      var X=cx+q[0]*S,Y=cy-q[1]*S;if(first){x.moveTo(X,Y);first=false}else x.lineTo(X,Y)}
-    x.strokeStyle=pl[6]?'#ff3b2e':'rgba(235,231,223,.55)';x.lineWidth=pl[6]?2:1.2;x.stroke();
-    var q2=pr(tv);if(q2[2]>-0.1&&draw>=1){x.fillStyle=pl[6]?'#ff3b2e':'#ebe7df';x.beginPath();x.arc(cx+q2[0]*S,cy-q2[1]*S,3,0,6.283);x.fill();
-      if(q2[2]>0){x.font='600 11px Mono';x.fillText(pl[0].toUpperCase(),cx+q2[0]*S+7,cy-q2[1]*S-6)}}});
-  [[1.35,103.8],[-33.9,151.2],[35.7,139.7],[-23.5,-46.6],[6.5,3.4],[52.5,13.4],[43.7,-79.4]].forEach(function(c,k){var q=pr(v3(c[0],c[1]));if(q[2]<0)return;var X=cx+q[0]*S,Y=cy-q[1]*S;if(X<0||Y<0||X>W||Y>H)return;var a=(Math.sin(t*2+k*1.7)+1)/2;x.strokeStyle='rgba(255,216,74,'+(0.15+a*0.4)+')';x.beginPath();x.arc(X,Y,3+a*6,0,6.283);x.stroke()});
-  x.fillStyle='#ff3b2e';x.beginPath();x.arc(cx+hq[0]*S,cy-hq[1]*S,5+Math.sin(t*3)*1.5,0,6.283);x.fill();
-  x.strokeStyle='rgba(255,59,46,.4)';x.beginPath();x.arc(cx+hq[0]*S,cy-hq[1]*S,12+((t*14)%14),0,6.283);x.stroke();x.fillStyle='#ff3b2e';x.font='700 12px Mono';x.fillText('BANGALORE · KERALA',cx+hq[0]*S+14,cy-hq[1]*S+22);
-  rows.forEach(function(r,i){r.classList.toggle('on',i===active)});
-  var mins=t*3;document.getElementById('where-i-work-live').innerHTML='<b>IST '+clockAt(5.5,mins)+'</b><br>GST '+clockAt(4,mins)+' · GMT '+clockAt(0,mins)+' · ET '+clockAt(-5,mins);
+  var rot=-(72+Math.sin(t*0.15)*28)*D,tilt=-0.22,cr=Math.cos(rot),sr=Math.sin(rot),ct=Math.cos(tilt),st=Math.sin(tilt);
+  function pr(v){var X=v[0]*cr+v[2]*sr,Z=-v[0]*sr+v[2]*cr,Y=v[1]*ct-Z*st;Z=v[1]*st+Z*ct;return[X,Y,Z]}
+  var S=Math.min(W*0.42,H*0.38),cx=W*0.5,cy=H*0.52,cw=Math.max(6,S/40),ch=cw*1.6;
+  x.clearRect(0,0,W,H);x.font='600 '+Math.round(ch*0.95)+'px Mono';x.textAlign='center';x.textBaseline='middle';
+  var L=[-0.45,0.55,0.7],ir=cr,isr=sr;
+  for(var py=cy-S;py<=cy+S;py+=ch)for(var px=cx-S;px<=cx+S;px+=cw){
+    var X=(px-cx)/S,Y=-(py-cy)/S,r2=X*X+Y*Y;if(r2>1)continue;var Z=Math.sqrt(1-r2);
+    var l=Math.max(0,X*L[0]+Y*L[1]+Z*L[2]);
+    // inverse rotate to get lat/lon for graticule
+    var y0=Y*ct+Z*st,z0=-Y*st+Z*ct,x0=X*cr-z0*sr,zz=X*sr+z0*cr,lat=Math.asin(Math.max(-1,Math.min(1,y0)))/D,lon=Math.atan2(x0,zz)/D;
+    var tol=(ch/S)*57.3*0.55/Math.max(0.35,Z),tolo=(cw/S)*57.3*0.6/Math.max(0.3,Z*Math.cos(lat*D)),gl=Math.abs(((lat+90)%20+20)%20-10)>10-tol,go=Math.abs(((lon+180)%20+20)%20-10)>10-tolo,grid=gl||go;
+    var ch2=grid?(gl&&go?'+':gl?'-':'|'):' ..::'[Math.min(4,Math.floor(l*5))];if(ch2===' ')continue;
+    x.globalAlpha=grid?0.35+l*0.55:0.12+l*0.45;x.fillStyle=grid?'#ebe7df':'#a89c92';x.fillText(ch2,px,py)}
+  x.globalAlpha=1;x.strokeStyle='rgba(235,231,223,.12)';x.beginPath();x.arc(cx,cy,S+cw*0.6,0,6.283);x.stroke();
+  x.globalAlpha=1;
+  var home=v3(12.97,77.59),hq=pr(home),act=Math.floor(t*0.6)%C.length;
+  ANY.forEach(function(c,i){var q=pr(v3(c[0],c[1]));if(q[2]<0.05)return;var a=(Math.sin(t*2+i*1.7)+1)/2;x.fillStyle='rgba(255,216,74,'+(0.35+a*0.6)+')';x.fillText('+',cx+q[0]*S,cy-q[1]*S)});
+  C.forEach(function(c,i){if(i===0)return;var tv=v3(c[1],c[2]);x.beginPath();var f=true;
+    for(var s=0;s<=36;s++){var u=s/36,m=[home[0]*(1-u)+tv[0]*u,home[1]*(1-u)+tv[1]*u,home[2]*(1-u)+tv[2]*u],n=Math.hypot(m[0],m[1],m[2]),lift=1+Math.sin(u*Math.PI)*(i>8?0.12:0.04),q=pr([m[0]/n*lift,m[1]/n*lift,m[2]/n*lift]);
+      if(q[2]<0){f=true;continue}var X=cx+q[0]*S,Y=cy-q[1]*S;if(f){x.moveTo(X,Y);f=false}else x.lineTo(X,Y)}
+    x.strokeStyle=i===act?'#ff3b2e':(c[3]?'rgba(255,59,46,.7)':'rgba(235,231,223,.35)');x.lineWidth=i===act?2:1;x.stroke();
+    var q=pr(tv);if(q[2]>0.05){x.fillStyle=i===act||c[3]?'#ff3b2e':'#ebe7df';x.fillText('@',cx+q[0]*S,cy-q[1]*S);
+      if(i===act){x.save();x.textAlign='left';x.font='600 11px Mono';x.fillText(c[0].toUpperCase(),cx+q[0]*S+8,cy-q[1]*S-8);x.restore()}}});
+  if(hq[2]>0){x.fillStyle='#ff3b2e';x.font='800 '+Math.round(ch*1.4)+'px Mono';x.fillText('@',cx+hq[0]*S,cy-hq[1]*S);x.strokeStyle='rgba(255,59,46,.5)';x.beginPath();x.arc(cx+hq[0]*S,cy-hq[1]*S,10+((t*14)%16),0,6.283);x.stroke()}
+  links.forEach(function(a,i){a.classList.toggle('on',i===act)});
+  if(t-lt>1){lt=t;live.innerHTML='<b>IST '+clk(5.5)+'</b><br>GST '+clk(4)+' · GMT '+clk(0)+' · ET '+clk(-5)}
 });
-
 })(document.getElementById("where-i-work"));
 (function(ROOT){
 
