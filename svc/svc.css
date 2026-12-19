@@ -32,7 +32,7 @@ body[data-region=uae],body[data-region=gulf]{--acc:#0e7c72}
 .chips div{border:1px solid var(--ink);background:#fff;padding:8px 12px;font-family:var(--mono);font-size:12px;line-height:1.3}
 .chips b{display:block;font-family:'Archivo',sans-serif;font-stretch:80%;font-weight:900;font-size:24px;color:var(--acc)}
 /* answer */
-.sv .answer{border-left:6px solid var(--acc);background:#fff;padding:18px 22px;margin:8px 0 40px;max-width:900px}
+.sv .answer{border-left:6px solid var(--acc);background:#fff;color:var(--ink);padding:18px 22px;margin:8px 0 40px;max-width:900px}
 .sv .answer b{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 .sv .answer p{margin:6px 0 0;font-size:18px}
 /* stacking cards */
