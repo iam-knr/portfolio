@@ -5,7 +5,7 @@ window.KNRTERM = function (box, input, onPlay) {
   var C = {
     help: function () { line('Try: whoami, tools, work, stack, book, hire, play, clear'); },
     whoami: function () { line('Kailas Nath R. Most people say KNR.'); line('Agentic AI Consultant. Digital Marketing Consultant. Advertising Trainer.'); line('I run ads for brands, build AI agents for marketing teams, and teach both.'); },
-    tools: function () { line('adcheck      Chrome extension · Meta ad rejection checker'); line('backstep     WordPress plugin · rolls back bad updates'); line('bigseo       WordPress plugin · programmatic SEO, 100+ installs'); line('shika        Desktop app · offline voice typing'); },
+    tools: function () { line('adcheck      Firefox + Edge extension · Meta ad rejection checker'); line('backstep     WordPress plugin · rolls back bad updates'); line('bigseo       WordPress plugin · programmatic SEO, 100+ installs'); line('shika        Desktop app · offline voice typing'); },
     work: function () { line('Ads Mentor         Co-founder'); line('Dealfox AI CRM     Deal Ka Jaadugar'); line('Big Stone Agency   Digital Marketing & Agentic AI Consultant'); line('4000+ marketers trained so far.'); },
     stack: function () { line('code     TypeScript, PHP, Python'); line('ads      Meta, Google, LinkedIn, DV360'); line('agents   Claude, MCP, n8n'); link('github.com/iam-knr', 'https://github.com/iam-knr/'); },
     book: function () { line('The Ad Account Nobody Shows You. 160+ screenshots, 75 SOPs.'); link('Open the book page', 'https://books.iamknr.in/'); },

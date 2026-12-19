@@ -184,3 +184,5 @@ main.bl{padding-top:6px}
  .bl-k{padding:2px 0 0;font-size:10.5px}
  .bl-t{padding:3px 0 0;font-size:14px;line-height:1.28}
 }
+
+.stores{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}article .stores a.btn{display:inline-flex;align-items:center;gap:6px;margin:0;padding:11px 18px;background:var(--ink);color:#f3efe8;text-decoration:none;font-weight:700;font-size:15px;border:2px solid var(--ink)}article .stores a.btn:hover{background:var(--red);border-color:var(--red)}article .stores a.btn+a.btn{background:transparent;color:var(--ink)}article .stores a.btn+a.btn:hover{color:#fff}
