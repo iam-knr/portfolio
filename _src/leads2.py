@@ -41,7 +41,7 @@ faq=[('Do small businesses need a digital marketing consultant?','Not always. If
 rel=['consult','fees','meta','gads'],read=['guide','otp','ailp'],msg='Hi KNR, I run a small business and need help with '))
 Q.append(dict(slug='corporate-digital-marketing-training-india',crumb='Corporate digital marketing training in India',tag='Corporate training',typ='Corporate digital marketing and AI training',
 title='Corporate Digital Marketing Training in India, AI and Ads | KNR',
-desc='Corporate digital marketing training in India on Meta Ads, Google Ads, SEO and AI tools, taught on your own accounts. Half day to four days, set by what your team needs.',
+desc='Corporate digital marketing training in India: Meta Ads, Google Ads, SEO and AI, on your own accounts. Half day to four days, set by your need.',
 h1='Corporate Digital Marketing Training in India: On Your Accounts, Not on Slides',
 dek='Training for marketing teams, sales teams and agencies. We work on your real campaigns and tools, so people leave with work done, not only notes.',
 answer='I am Kailas (KNR) Nath R, a corporate digital marketing trainer in India. I have trained more than 4,000 marketers in live classes and I still run ads myself. Sessions cover Meta Ads, Google Ads, SEO, reporting and AI tools such as Claude, ChatGPT, Gemini and n8n. A programme can be a half day, two days, four days or longer, depending on what the team needs. Live online, or on site by agreement.',
