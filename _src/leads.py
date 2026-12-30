@@ -88,13 +88,14 @@ faq=[('What is a CRO audit?','A CRO audit is a check of why visitors leave a pag
 rel=['lp','gads','meta','consult'],read=['ailp','otp','aiads'],msg='Hi KNR, I want a CRO audit for this page: '))
 AR='<span class="ar">&rarr;</span>'
 def make(p):
-    u=f"{B}/services/{p['slug']}/";s=T;W=wa(p['msg'])
+    path=p.get('path',f"/services/{p['slug']}/");u=B+path;s=T;W=wa(p['msg'])
+    s=re.sub(r'https://wa\.me/[^"]+',lambda m:E(W),s)
     for a,b in [(r'<title>.*?</title>',f"<title>{E(p['title'])}</title>"),(r'(<meta name="description" content=").*?(">)',None),(r'(<meta property="og:description" content=").*?(">)',None)]:
         s=re.sub(a,(lambda m,b=b:b) if b else (lambda m:m[1]+E(p['desc'])+m[2]),s,count=1,flags=re.S)
     s=re.sub(r'(<meta property="og:title" content=").*?(">)',lambda m:m[1]+E(p['title'])+m[2],s,count=1)
     s=s.replace(f'{B}/services/performance-marketing-consultant-india/',u)
     ld=re.search(r'(?s)(<script type="application/ld\+json">)(.*?)(</script>)',s);person=[x for x in json.loads(ld[2])['@graph'] if x['@type']=='Person'][0]
-    g=[{"@type":"Service","@id":u+"#service","name":p['h1'],"serviceType":p['typ'],"description":p['desc'],"url":u,"areaServed":{"@type":"Country","name":"India"},"provider":{"@id":B+"/#kailas"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://topmate.io/iamknr"}},
+    g=[{"@type":"Service","@id":u+"#service","name":p['h1'],"serviceType":p['typ'],"description":p['desc'],"url":u,"areaServed":{"@type":"Country","name":"India"},"provider":{"@id":B+"/#kailas"},"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://topmate.io/iamknr"},**({"offers":[{"@type":"Offer","name":n,"price":str(c),"priceCurrency":"INR","url":"https://topmate.io/iamknr"} for n,_,c,_ in p['offers']]} if p.get('offers') else {})},
      {"@type":"WebPage","@id":u+"#webpage","url":u,"name":p['title'],"description":p['desc'],"inLanguage":"en-IN","datePublished":D,"dateModified":D,"isPartOf":{"@id":B+"/#website"},"about":{"@id":u+"#service"}},
      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":B+"/"},{"@type":"ListItem","position":2,"name":"Services","item":B+"/services/"},{"@type":"ListItem","position":3,"name":p['crumb']}]},
      {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faq']]},person]
@@ -115,7 +116,7 @@ def make(p):
 </article>
 '''
     i=s.index('<main>');j=s.index('<section class="close rv">');s=s[:i]+main+s[j:]
-    import os;os.makedirs('services/'+p['slug'],exist_ok=True);open(f"services/{p['slug']}/index.html",'w',encoding='utf8').write(s)
+    import os;os.makedirs(path.strip('/'),exist_ok=True);open(path.strip('/')+"/index.html",'w',encoding='utf8').write(s)
 if __name__=='__main__':
     for p in P:make(p)
     # WhatsApp on every service, city and article page
