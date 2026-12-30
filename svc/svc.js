@@ -43,3 +43,6 @@ document.querySelectorAll('.clk').forEach(function(c){
   c.querySelector('[data-t=ov]').textContent=first<0?'Limited, book by email':fmt(first*60)+' to '+fmt(last*60)}
  draw();setInterval(draw,30000)});
 })();
+/* lead clicks, for Google Tag Manager */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="topmate.io"]');if(!a)return;
+ (window.dataLayer=window.dataLayer||[]).push({event:'lead_click',lead_channel:a.href.indexOf('wa.me')>-1?'whatsapp':'call_booking',lead_page:location.pathname})});

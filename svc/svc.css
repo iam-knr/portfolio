@@ -174,3 +174,8 @@ background:radial-gradient(circle,rgba(226,29,29,.55) 0 1.1px,transparent 1.6px)
 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .sv .gimg figcaption{position:absolute;left:0;bottom:0;background:#e21d1d;color:#fff;font:600 12px/1 monospace;padding:6px 10px;letter-spacing:.04em;text-transform:uppercase}
 @media(max-width:700px){.sv .gal{grid-template-columns:1fr}}
+/* contact bar on phones */
+.leadbar{display:none}
+@media (max-width:760px){.leadbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.leadbar a{display:flex;align-items:center;justify-content:center;min-height:52px;font-weight:800;text-decoration:none;background:#fff;color:var(--ink)}
+.leadbar a.p{background:var(--acc);color:#fff}.sv{padding-bottom:calc(54px + env(safe-area-inset-bottom))}}
